@@ -8,4 +8,8 @@ This simple application showcases some features of BlackLab. Here are a few sear
 
 You can also change the operator used to combine search clauses (And/Or), or add filter settings in the box below the search fields (click ‘Show’).
 
-Please note that this is just a small sample of the capabilities of BlackLab. Check out all [[features]] or [[Building and testing BlackLab|test it yourself]].
+Please note that this is just a small sample of the capabilities of BlackLab.
+More info:
+* [[Features|List of features]]
+* [[Building and testing BlackLab|Test it yourself]]
+* [[Frequently Asked Questions]]
