@@ -10,4 +10,4 @@ More information:
 * [[Try a demo]]
 * [[Frequently Asked Questions]]
 * [[Build and test it]]
-* For technical questions about BlackLab, contact Jan Niestadt ([mailto:jan.niestadt@inl.nl jan.niestadt@inl.nl]).
+* For technical questions about BlackLab, contact Jan Niestadt (jan.niestadt@inl.nl)
