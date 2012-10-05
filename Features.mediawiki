@@ -6,3 +6,5 @@ BlackLab features include:
 * '''Accurate highlighting''' of hits in a document and fast KWIC (keyword in context) view of hits. 
 * '''Random sampling''' of results, to get a representative sample from a large result set. [planned]
 * '''Fast and easy indexing''' of large XML datasets in several well-known formats, or add your own.
+
+[[Try BlackLab online]]!
