@@ -1,0 +1,65 @@
+
+== About the query tool ==
+
+The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using three different query languages (confusingly, two of them are both known as “CQL”):
+
+* Lucene Query Language, the query parser supplied with Lucene. A familiar syntax for including/excluding terms, similar to how many search engines operate.
+* The Corpus Query Language, aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine .
+* The Contextual Query Language, the information retrieval language developed and maintained by the US Library of Congress .
+
+Note that not all features of each query language are supported yet, but the basics are.
+
+== Paging, sorting and grouping ==
+As a first query, type "stad" (city) and press Enter. The first twenty hits for this query are shown.
+To page through the results, use the commands “next” and “previous” (or their one-letter abbreviations). You can also change the number of hits displayed per page by using the “pagesize” command followed by a number.
+
+You can sort the hits using the command “sort <criterium>”. The criterium can be “match”, “left” or “right”. “match” sorts by matched text, “left” sorts by left context (the text to the left of the matched text), and “right” sorts by right context.
+
+You can group the hits using “group <criterium>”. Valid values are again “match”, “left” or “right”. Here, “left” and “right” group on the single word occurring to the left or right of the matched text.
+Once you group hits, you enter group mode. The groups are displayed in columns: group number, group size and group identity. If there are many groups, you can page through the groups using the same command as for hits. You can also sort the groups by “identity” or “size”.
+
+To examine the hits in a group, enter “group n”, where n is the group number displayed at the beginning of the line (the second number is the group size). To leave group mode and go back to showing all hits, enter “hits”. To get back to group mode, enter “groups”.
+
+== Corpus Query Language ==
+The demo starts out in Lucene mode. More interesting searches are possible with the Corpus Query Language. Enter the command “switch” to switch to the Corpus Query Language.
+
+The Corpus Query Language expresses queries as sequences of token queries. It is therefore mainly useful to find specific types of phrases in a larger text.
+
+An example of a simple query (note that the quotes are required):
+
+  "de" "sta.*"
+
+This searches for the word “de” followed by a word starting with “sta”. As you can see, regular expressions can be used to build token queries.
+
+Equivalent to the above query is:
+
+  [word="de"]  [word="sta.*"]
+
+In addition to using regular expressions to express single-token restrictions, a similar notation can be used to express restrictions on sequences of tokens. For example:
+
+  "der.*"{2,}
+
+This query finds two or more successive words starting with "der". You can also use the regular expression operators such as *, + and ? to build multi-token regular expressions:
+
+  "in" "de"? "gang" "g.*"
+
+If your corpus is tagged with headword and part of speech (the supplied test set is), you can search for these features as well:
+
+  [hw="zijn"] [hw="blijven"]
+
+This find forms of these verbs (“to be” and “to stay”) occurring together.
+
+  [pos="a.*"]+ "man"
+
+This finds the word "man" with one or more adjectives applied to it.
+
+== Contextual Query Language ==
+Type “switch” again to switch to Contextual Query Language mode.
+
+NOTE: the Contextual Query Language parser is still heavily in development, and very limited. It will soon be updated with more features, including wildcard search, searching for word properties, etc.
+Source code and API docs
+
+The BlackLab source code is included so you can get a feel for the library and see how we implemented certain features. Also included are the (generated) API docs, handy for reference.
+A simple ‘toy’ example program, demonstrating both indexing and searching, can be found in nl.inl.blacklab.example.
+
+The demo discussed above can be found in nl.inl.blacklab.tool.QueryTool. It’s obviously a bit more complicated than the example application, but should still be fairly easy to read.
