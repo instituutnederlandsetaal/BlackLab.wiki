@@ -8,4 +8,4 @@ This simple application showcases some features of BlackLab. Here are a few sear
 
 You can also change the operator used to combine search clauses (And/Or), or add filter settings in the box below the search fields (click ‘Show’).
 
-To experiment with more of BlackLab’s features, please run the QueryTool commandline demo (described in a separate document).
+Please note that this is just a small sample of the capabilities of BlackLab. Check out all [[BlackLab features|features]] or [[Building and testing BlackLab|test it yourself]].
