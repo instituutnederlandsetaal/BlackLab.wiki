@@ -42,3 +42,15 @@ A few test queries to try while in CorpusQL mode:
 * “.*n” “in” (word ending in ‘n’ followed by “in”)
 
 Of course, this is just a tiny toy data set. We will provide larger test sets soon.
+
+=== Anatomy of a BlackLab application ===
+
+Here’s the basic structure of a BlackLab search application, to give you an idea of where to look in the source code and documentation (note that we leave nl.inl.blacklab out of the package names for brevity):
+
+# Instantiate a search.Searcher object. This provides the main BlackLab API.
+# Construct a search.TextPattern structure that represents your query. You may want to do this from a query parser, or use one of the query parsers supplied with BlackLab (queryParser.corpusql.CorpusQueryLanguageParser, …).
+# Call the Searcher.find() method to translate the TextPattern into a standard Lucene SpanQuery, execute it, and collect the hits in a search.Hits object. Each of these steps may also be done manually if you wish to have more control over the process.
+# Sort or group the results, using Hits.sort() or the search.grouping.ResultsGrouper class and a search.grouping.HitProperty object to indicate the sorting/grouping criteria.
+# Select a few of your Hits to display by wrapping them in a search.HitsWindow.
+# Loop over the HitsWindow and display each hit.
+# Close the Searcher object.
