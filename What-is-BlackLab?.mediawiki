@@ -1,0 +1,11 @@
+BlackLab is a corpus retrieval engine that extends Apache Lucene.
+It was developed at INL to provide a fast and featureful search
+interface on our large text corpora.
+
+BlackLab is licensed under the [http://www.apache.org/licenses/LICENSE-2.0 Apache License 2.0].
+
+More information:
+* [[Try a demo]]
+* [[FAQ|Frequently Asked Questions]]
+* [[Build and test it]]
+* For technical questions about BlackLab, contact Jan Niestadt ([mailto:jan.niestadt@inl.nl jan.niestadt@inl.nl]).
