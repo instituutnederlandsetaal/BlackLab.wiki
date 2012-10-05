@@ -1,0 +1,44 @@
+This page describes the steps necessary to get BlackLab in either binary or source form, test it out, and write your own applications  using it.
+
+== Getting the source code ==
+If you’d like to test out BlackLab, play around with it, have a look at its internals or even build a custom version of it, you need to get the source code.
+
+The source code for BlackLab is hosted here on GitHub. There are several ways to get it, from downloading it in a ZIP file to cloning it using Git, to checking out a working copy using GitHub’s SVN interface.
+
+For this document, we assume you’ve used one of these ways to get BlackLab.
+
+== Building the library ==
+
+=== Building using Ant ===
+An Ant buildfile is provided with the source code. If you run Ant from the project directory, it should build BlackLab.jar and place it in the dist subdirectory.
+
+=== Building from Eclipse ===
+The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using EGit) and build it from there.
+
+=== CQL parser generation using JavaCC ===
+The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. 
+
+Then you should use Ant to build the ‘parsers’ target.
+
+== Testing the library ==
+
+=== Indexing the test data ===
+A very small set of test data is provided in the test-data/input directory. The test data is in PageXML format. To index this data, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon with a semicolon):
+
+  java -cp "BlackLab.jar:lib" nl.inl.blacklab.indexers.pagexml.IndexPageXml ../test-data/testset.properties
+
+This will create a new directory under the test-data directory called ‘index’. This is the BlackLab index.
+
+=== Querying the index ===
+To use the BlackLab query tool to search this index, type:
+
+  java -jar BlackLab.jar ../test-data/index
+
+The query tool will start in CorpusQL mode. You can type “sw” to switch to the other modes. Some help will be printed about each query language.
+
+A few test queries to try while in CorpusQL mode:
+* “de” (the)
+* “de” “dienst” (the service)
+* “.*n” “in” (word ending in ‘n’ followed by “in”)
+
+Of course, this is just a tiny toy data set. We will provide larger test sets soon.
