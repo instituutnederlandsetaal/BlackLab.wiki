@@ -13,7 +13,7 @@ For this document, we assume you’ve used one of these ways to get BlackLab.
 An Ant buildfile is provided with the source code. If you run Ant from the project directory, it should build BlackLab.jar and place it in the dist subdirectory.
 
 === Building from Eclipse ===
-The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using EGit) and build it from there.
+The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using [http://www.eclipse.org/egit/ EGit]) and build it from there.
 
 === CQL parser generation using JavaCC ===
 The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. 
