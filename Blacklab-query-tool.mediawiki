@@ -1,4 +1,3 @@
-
 == About the query tool ==
 
 The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using three different query languages (confusingly, two of them are both known as “CQL”):
