@@ -34,7 +34,7 @@ To use the BlackLab query tool to search this index, type:
 
   java -jar BlackLab.jar ../test-data/index
 
-The query tool will start in CorpusQL mode. You can type “sw” to switch to the other modes. Some help will be printed about each query language. See also [[BlackLab QueryTool]].
+The query tool will start in CorpusQL mode. You can type “sw” to switch to the other modes. Some help will be printed about each query language. See also [[BlackLab query tool]].
 
 A few test queries to try while in CorpusQL mode:
 * “de” (the)
