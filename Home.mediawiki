@@ -8,6 +8,6 @@ BlackLab is licensed under the [http://www.apache.org/licenses/LICENSE-2.0 Apach
 
 More information:
 * [[Try a demo]]
-* [[FAQ|Frequently Asked Questions]]
+* [[Frequently Asked Questions]]
 * [[Build and test it]]
 * For technical questions about BlackLab, contact Jan Niestadt ([mailto:jan.niestadt@inl.nl jan.niestadt@inl.nl]).
