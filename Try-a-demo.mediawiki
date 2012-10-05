@@ -1,0 +1,11 @@
+Corpus Gysseling, a small corpus of historic Dutch (1200-1300), is our first publicly available application (still in beta) using BlackLab: http://tinyurl.com/gysseling
+
+This simple application showcases some features of BlackLab. Here are a few searches you can try:
+
+* Lemma: “koe”        Finds all forms of the word “koe” (cow)<br/>Other words to try: “wet” (law), “zien” (to see), “groot” (large)
+* POS: “NOU*”     Find all nouns<br/>Other values to try: “VRB*” (verbs), “ADJ*” (adjectives)
+* Word form: “coe”    Find a specific historic spelling of “koe”
+
+You can also change the operator used to combine search clauses (And/Or), or add filter settings in the box below the search fields (click ‘Show’).
+
+To experiment with more of BlackLab’s features, please run the QueryTool commandline demo (described in a separate document).
