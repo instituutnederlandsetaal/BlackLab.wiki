@@ -7,7 +7,7 @@ interface on large text corpora.
 BlackLab is licensed under the [http://www.apache.org/licenses/LICENSE-2.0 Apache License 2.0].
 
 More information:
-* [[Try a demo]]
+* [[Corpus Gysseling online|Try a demo]]
 * [[Frequently Asked Questions]]
 * [[Build and test it]]
 * For technical questions about BlackLab, contact Jan Niestadt (jan.niestadt@inl.nl)
