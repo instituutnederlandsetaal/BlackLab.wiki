@@ -1,0 +1,8 @@
+BlackLab features include: 
+* '''Complex fields'''. Complex fields are search fields that can have multiple searchable properties for each token. Properties may include word form, headword, part of speech, etc. They may be combined when searching, so you can search for all verb forms starting with “a”. 
+* '''Find regular-expression-like patterns'''. Like being able to search for one or more adjectives, followed by the word “cow”, followed within 3 words by a form of the verb “to walk”. 
+* '''Search within XML tags''' occurring in a text. For example, if your text is tagged with <ne> tags around named entities (people, organisations, locations), BlackLab allows you to search for named entities occurring in the text that contain the word “city”. 
+* '''Fast grouping and sorting''' of large result sets on several criteria, including context (hit text, left context of hit, right context of hit). For example, you can group results by the word occurring to the right of the matched word(s). 
+* '''Accurate highlighting''' of hits in a document and fast KWIC (keyword in context) view of hits. 
+* '''Random sampling''' of results, to get a representative sample from a large result set. [planned]
+* '''Fast and easy indexing''' of large XML datasets in several well-known formats, or add your own.
