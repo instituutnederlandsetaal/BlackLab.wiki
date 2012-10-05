@@ -10,4 +10,5 @@ More information:
 * [[Try BlackLab online|Try an online demo]]
 * [[Frequently Asked Questions]]
 * [[Building and testing BlackLab|Build and test it yourself]]
+* Follow [https://twitter.com/BlackLabINL @BlackLabINL] on Twitter!
 * For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl)
