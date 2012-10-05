@@ -9,5 +9,5 @@ BlackLab is licensed under the [http://www.apache.org/licenses/LICENSE-2.0 Apach
 More information:
 * [[Corpus Gysseling online|Try a demo]]
 * [[Frequently Asked Questions]]
-* [[Build and test it]]
-* For technical questions about BlackLab, contact Jan Niestadt (jan.niestadt@inl.nl)
+* [[Building and testing BlackLab|Build and test it]]
+* For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl)
