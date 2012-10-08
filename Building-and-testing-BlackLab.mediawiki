@@ -23,11 +23,13 @@ Then you should use Ant to build the ‘parsers’ target.
 == Testing the library ==
 
 === Indexing the test data ===
-A very small set of test data is provided in the test-data/input directory. The test data is in PageXML format. To index this data, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon with a semicolon):
+A very small set of test data is provided in the test-data/input directory. The test data is in PageXML format. To index this data, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
 
   java -cp "BlackLab.jar:lib" nl.inl.blacklab.indexers.pagexml.IndexPageXml ../test-data/testset.properties
 
-This will create a new directory under the test-data directory called ‘index’. This is the BlackLab index.
+The 'IndexPageXml' tool takes a properties file as its single parameter. The properties file contains absolute or relative (to the location of the properties file) paths to the input files and the output (index) directory. The input directory is scanned recursively. All files are interpreted as PageXML files, parsed and indexed. If you want to test with a larger dataset, download the one we provide (@@@ coming soon) and extract it to a location outside the project directory.
+
+Executing the above command will create a new directory under the test-data directory called ‘index’. This is the BlackLab index.
 
 === Querying the index ===
 To use the BlackLab query tool to search this index, type:
