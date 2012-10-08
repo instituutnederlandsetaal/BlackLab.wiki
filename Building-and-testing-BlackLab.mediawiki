@@ -12,6 +12,8 @@ For this document, we assume you’ve used one of these ways to get BlackLab.
 === Building using Ant ===
 An Ant buildfile is provided with the source code. If you run Ant from the project directory, it should build BlackLab.jar and place it in the dist subdirectory.
 
+The ant build will automatically generate up-to-date Javadocs for BlackLab.
+
 === Building from Eclipse ===
 The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using [http://www.eclipse.org/egit/ EGit]) and build it from there.
 
