@@ -20,6 +20,8 @@ Queries can be supplied in many different forms, depending on what you’re fami
 
 You can also add your own query language if you want. All you need is a parser for your language.
 
+BlackLab is documented using Javadoc. See [[Building and testing BlackLab]] for how to generate up-to-date API reference documentation. In addition to the reference documentation, this wiki is intended to provide an overview as well as guides to common tasks. We're still adding to this. If you have additional questions, contact us (see below)!
+
 
 == Is it fast? ==
 Yes, we made sure the features we added don’t compromise Lucene’s impressive search speed. Of course, search and index speed varies based on machine and disk speed and available memory, but here are a few examples, from on a reasonably fast machine with 32GB RAM.
