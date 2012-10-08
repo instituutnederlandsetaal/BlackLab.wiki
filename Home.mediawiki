@@ -9,6 +9,6 @@ More information:
 * [[Features|List of features]]
 * [[Try BlackLab online|Try an online demo]]
 * [[Frequently Asked Questions]]
-* [[Building and testing BlackLab|Build and test it yourself]]
+* [[Building and testing BlackLab|Build and test it yourself]] (also describes how to get API reference documentation)
 * Follow [https://twitter.com/BlackLabINL @BlackLabINL] on Twitter!
 * For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl)
