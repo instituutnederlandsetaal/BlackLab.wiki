@@ -10,5 +10,8 @@ You should be able to figure out the rest of the DocIndexerXmlExample class read
 
 (Note that the DocIndexer classes, and adding new file formats in general, is an area where we still have major improvements in developer-friendlyness planned. In the end, it should only be a matter of writing a configuration file)
 
-If you view the resulting Lucene index in the Luke index viewer, you can see how properties and alternatives work: they are stored as separate fields in the Lucene index, and combined when searching.
+If you view a BlackLab Lucene index in the Luke index viewer (you would need to set a breakpoint to do this in the example application, because it cleans up the temporary directory at the end), you can see how properties and alternatives work: they are stored as separate fields in the Lucene index, and combined when searching.
 
+The search part of the main function should be pretty self-explanatory, and hopefully demonstrates how easy it is to use BlackLab. Two things perhaps require some clarification: the statement "hits.findConcordances()" uses the ContentStore (a special way of storing the originally indexed content that allows us to quickly assemble specific parts of documents) to find the XML context snippet for each of the hits found, so they can be displayed. The following loop uses the utility method xmlToPlainText to strip out any XML tags in the snippet.
+
+That hopefully explains the basics of indexing and searching with BlackLab. If part of this is still unclear, or you have additional questions, don't hesitate to contact me at jan.niestadt@inl.nl.
