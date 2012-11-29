@@ -24,7 +24,7 @@ For example, recently Lucene 4.0 came out, and it appears to speed up several im
 
 That, for me, defines BlackLab's niche in the ecosystem of text search. It's fully written in Java and has a mature, actively developed open source project as its basis. It's a great position to start from and allows us to add advanced features to BlackLab without ever having to worry about the low-level side of things.
 
-We believe this niche needed filling, so we went ahead and gave it a shot. We invite you to try it out. See for yourself if this is just a short-lived evolutionary oddity, or a viable new species. If you have any questions or comments, let us know. Together we can make BlackLab thrive!
+We believe this niche needed filling, so we went ahead and gave it a shot. We invite you to [https://github.com/INL/BlackLab/wiki try it out]. See for yourself if this is just a short-lived evolutionary oddity, or a viable new species. If you have any questions or comments, let us know. Together we can make BlackLab thrive!
 
 == 1 - Introducing BlackLab ==
 
