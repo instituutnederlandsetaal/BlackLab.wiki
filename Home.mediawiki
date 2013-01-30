@@ -13,4 +13,4 @@ More information:
 * [[Building and testing BlackLab|Build and test it yourself]] (also describes how to get API reference documentation)
 * [[BlackLab blog]]
 * Follow [https://twitter.com/BlackLabINL @BlackLabINL] on Twitter!
-* For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl)
+* For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl) or Valentijn Geirnaert (valentijn.geirnaert@inl.nl)
