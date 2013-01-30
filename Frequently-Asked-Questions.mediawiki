@@ -59,4 +59,4 @@ We intend to keep improving BlackLab. Here are a some things we intend to work o
 == More questions? ==
 For technical questions about BlackLab, contact Jan Niestadt (jan.niestadt@inl.nl) or Valentijn Geirnaert (valentijn.geirnaert@inl.nl).
 
-Always happy to chat with fellow search geeks! :-)
+We're always happy to chat with fellow search geeks! :-)
