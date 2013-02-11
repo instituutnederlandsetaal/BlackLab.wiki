@@ -12,7 +12,7 @@ Lucene can index multiple values for a word position in a single field, but you 
 
 ''' Regular Expression Queries '''
 
-The second important feature on our wish list was the ability to search for queries with a regular expression structure at the word level. So for example, we want to search for an article ("a", "an" or "the"), followed by two or more adjectives, followed by a form of the headword "cat". Examples of hits for that query would be "the sleepy long-haired white cats" and "an inquisitive black cat". We could denote this query in Corpus Query Language as follows:
+The second key feature on our wish list was the ability to search for queries with a regular expression structure at the word level. So for example, we want to search for an article ("a", "an" or "the"), followed by two or more adjectives, followed by a form of the headword "cat". Examples of hits for that query would be "the sleepy long-haired white cats" and "an inquisitive black cat". We could denote this query in Corpus Query Language as follows:
 
   [pos = "ART"] [pos = "ADJ"]{2,} [hw = "cat"]
 
@@ -22,7 +22,7 @@ So, I implemented SpanQueryRepetition and SpanQuerySequence for this purpose. Th
 
 ''' Match All Operator '''
 
-The third interesting challenge was supporting "match all" operators. For example: <pre>[]{2} "apple"</pre> 
+A third interesting challenge was how to support "match all" operators. For example: <pre>[]{2} "apple"</pre> 
 
 This searches for apple preceded by two arbitrary words. The match all operator can be used as a prefix, infix or postfix operator, and we wanted generic support for all these situations. This was solved by creating a class SpanQueryExpansion, which expands hits from another query by a number of tokens to the left or right. Again, a bit of craftiness was required to maintain proper sort order and prevent doubles.
 
