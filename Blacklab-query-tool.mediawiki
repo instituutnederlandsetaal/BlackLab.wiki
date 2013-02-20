@@ -52,13 +52,87 @@ This find forms of these verbs (“to be” and “to stay”) occurring togethe
 
 This finds the word "man" with one or more adjectives applied to it.
 
-== Contextual Query Language ==
-Type “switch” again to switch to Contextual Query Language mode.
+== QueryTool reference ==
 
-NOTE: the Contextual Query Language parser is still heavily in development, and very limited. It will soon be updated with more features, including wildcard search, searching for word properties, etc.
-Source code and API docs
+=== CorpusQL examples ===
+Find words starting with "sta":
+ "sta.*"
 
-The BlackLab source code is included so you can get a feel for the library and see how we implemented certain features. Also included are the (generated) API docs, handy for reference.
-A simple ‘toy’ example program, demonstrating both indexing and searching, can be found in nl.inl.blacklab.example.
+Find "man" preceded by at least 2 adjectives:
+ [type="a.*"]{2,} "man"
 
-The demo discussed above can be found in nl.inl.blacklab.tool.QueryTool. It’s obviously a bit more complicated than the example application, but should still be fairly easy to read.
+Find "stad" and "dorp" with one word in between:
+ "stad" [] "dorp"
+
+Find "stad" and "dorp" with 2-10 words in between:
+ "stad" []{2,10} "dorp"
+
+Find all words:
+ []
+
+Zoek all bigrams:
+ [] []
+ []{2}
+
+"de" at the start of a named entity:
+ <ne> "de"
+
+"poorter" at the end of a named entity:
+ "poorter" </ne>
+
+Named entities containing "de":
+ <ne/> containing "de"
+
+"de" within a named entity:
+ "de" within <ne/>
+
+All named entities:
+ <ne/>
+
+All persons:
+ <ne type="per"/>
+
+Person names containing "van":
+ <ne type="per"/> containing "van"
+
+Locations starting with "de":
+ <ne type="loc" /> containing <ne> "de"
+
+=== Other commands ===
+Grouping
+ group match
+ group match lemma
+ group match type
+
+Sorting
+ sort left
+ sort right lemma
+
+Paging through results:
+ n(ext)
+ p(revious)
+
+Change context size (number of words around hit):
+ context 3
+ context 10
+
+Show document title in KWIC view:
+ doctitle on
+ doctitle off
+
+Case/diacritics-sensitivity:
+ sensitive on
+ sensitive off
+
+Filter on metadata (uses Lucene query syntax):
+ filter title.level1:"courant"
+ filter author.level1:"jansen"
+ filter author.level1:"sterkenburg" author.level2:"sterkenburg"
+ filter    (Filter weer leegmaken)
+
+Show index structure:
+ struct
+ structure
+
+=== Commandline editing ===
+Commandline editing is available if the JLine JAR is found on the classpath.
