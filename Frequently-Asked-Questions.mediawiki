@@ -8,7 +8,7 @@ BlackLab supports a few XML input formats right now, including [http://www.loc.g
 == Who uses it? ==
 * The Institute of Dutch Lexicology ([http://www.inl.nl/ INL]) is developing BlackLab and uses it for their corpus search applications, such as [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html Corpus Gysseling] and, soon, a 500M+ token corpus of contemporary Dutch.
 * Several participants in [http://www.clarin.nl/ CLARIN-NL] are working with BlackLab to build interoperable search web services.
-* Phil Burns of Northwestern University has an [http://devadorner.northwestern.edu/corpussearch/ experimental corpus search] site powered by BlackLab. Professor of English Martin Mueller has [https://scalablereading.northwestern.edu/2013/07/23/blacklab-searching-a-tcp-corpus-by-linguistic-and-structural-criteriq/ written] about his experiences with the application.
+* Phil Burns of Northwestern University has created an [http://devadorner.northwestern.edu/corpussearch/ experimental corpus search] site that's powered by BlackLab. Martin Mueller (Professor of English & Classics) has [https://scalablereading.northwestern.edu/2013/07/23/blacklab-searching-a-tcp-corpus-by-linguistic-and-structural-criteriq/ written] about his experiences with the application.
 * [http://www.nederlab.nl/ NederLab], a cooperation between many Dutch language-related organizations, is running a BlackLab experiment.
 * The OpenSONAR project, starting in the 2nd half of 2013, is evaluating BlackLab for providing a search interface on the SONAR corpus.
 
