@@ -11,6 +11,7 @@ BlackLab supports a few XML input formats right now, including [http://www.loc.g
 * Phil Burns of Northwestern University has created an [http://devadorner.northwestern.edu/corpussearch/ experimental corpus search] site that's powered by BlackLab. Martin Mueller (Professor of English & Classics) has [https://scalablereading.northwestern.edu/2013/07/23/blacklab-searching-a-tcp-corpus-by-linguistic-and-structural-criteriq/ written] about his experiences with the application.
 * [http://www.nederlab.nl/ NederLab], a cooperation between many Dutch language-related organizations, is running a BlackLab experiment.
 * The OpenSONAR project, starting in the 2nd half of 2013, is evaluating BlackLab for providing a search interface on the SONAR corpus.
+* If you're using BlackLab, let me know (jan.niestadt@inl.nl), I'd like to mention your project here!
 
 
 == Is it easy to use? ==
