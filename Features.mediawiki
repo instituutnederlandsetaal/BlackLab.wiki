@@ -8,3 +8,5 @@ BlackLab features include:
 * '''Fast and easy indexing''' of large XML datasets in several well-known formats, or add your own.
 
 [[Try BlackLab online]]!
+
+[https://github.com/INL/BlackLab/wiki/Frequently-Asked-Questions#wiki-Who_uses_it Who uses BlackLab?]
