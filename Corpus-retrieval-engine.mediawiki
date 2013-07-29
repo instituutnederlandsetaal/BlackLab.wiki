@@ -7,3 +7,5 @@ Example: you might want to search for a form of the word 'chicken' (singular or 
 A corpus retrieval engine allows you to specify and run queries like this. The above query might be put in Corpus Query Language like this: [pos="adj"]+ [hw="chicken"] (one or more adjectives following by a word whose headword is "chicken").
 
 Even if your corpus does not include headword/part-of-speech tagging, you can still benefit from other features that a corpus retrieval engine provides, such as sorting hits on the left or right context around the hit, or grouping on hit text.
+
+[https://github.com/INL/BlackLab/wiki/Frequently-Asked-Questions Frequently Asked Questions] about BlackLab
