@@ -5,6 +5,13 @@ With BlackLab, you can search for complex patterns of words (e.g. “find all no
 
 BlackLab supports a few XML input formats right now, including [http://www.loc.gov/standards/alto/ ALTO] and [http://www.tei-c.org/index.xml TEI]. Adding support for a new input format isn’t that hard. Right now, you have to write a single class to support a new format. In the future, we’d like to make it even easier: just write one configuration file.
 
+== Who uses it? ==
+* The Institute of Dutch Lexicology ([http://www.inl.nl/ INL]) is developing BlackLab and uses it for their corpus search applications, such as [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html Corpus Gysseling] and, soon, a 500M+ token corpus of contemporary Dutch.
+* Several participants in [http://www.clarin.nl/ CLARIN-NL] are working with BlackLab to build interoperable search web services.
+* Phil Burns of Northwestern University has an [http://devadorner.northwestern.edu/corpussearch/ experimental corpus search] site powered by BlackLab. Professor of English Martin Mueller has [https://scalablereading.northwestern.edu/2013/07/23/blacklab-searching-a-tcp-corpus-by-linguistic-and-structural-criteriq/ written] about his experiences with the application.
+* [http://www.nederlab.nl/ NederLab], a cooperation between many Dutch language-related organizations, is running a BlackLab experiment.
+* The OpenSONAR project, starting in the 2nd half of 2013, is evaluating BlackLab for providing a search interface on the SONAR corpus.
+
 
 == Is it easy to use? ==
 Yes! Ease of use was one of the design goals. The simplest program is 3 lines long: open a BlackLab index, execute a query, and close the index again.
