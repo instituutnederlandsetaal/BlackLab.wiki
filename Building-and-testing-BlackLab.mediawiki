@@ -25,11 +25,11 @@ Then you should use Ant to build the ‘parsers’ target.
 == Testing the library ==
 
 === Indexing the test data ===
-A very small set of test data is provided in the test-data/input directory. The test data is in PageXML format. To index this data, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
+A very small set of test data in various formats is provided in the test-data/input directory. To index one of these files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
 
-  java -cp "BlackLab.jar:lib" nl.inl.blacklab.indexers.pagexml.IndexPageXml ../test-data/testset.properties
+  java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool --create ../test-data/index "../test-data/input/TEI P4.xml" teip4
 
-The 'IndexPageXml' tool takes a properties file as its single parameter. The properties file contains absolute or relative (to the location of the properties file) paths to the input files and the output (index) directory. The input directory is scanned recursively. All files are interpreted as PageXML files, parsed and indexed. If you want to test with a larger dataset, download the one we provide (@@@ coming soon) and extract it to a location outside the project directory.
+The 'IndexTool' tool takes an index directory, input file(s) and an input format, as well as optional options. Start the IndexTool without parameters to see all the options. If you specify a directory as the input, it is scanned recursively. You can also specify a file glob (such as *.xml). If you want to test with a larger dataset or a format that is not currently supported, drop us a line (jan.niestadt@inl.nl).
 
 Executing the above command will create a new directory under the test-data directory called ‘index’. This is the BlackLab index.
 
@@ -41,9 +41,9 @@ To use the BlackLab query tool to search this index, type:
 The query tool will start in CorpusQL mode. You can type “sw” to switch to the other modes. Some help will be printed about each query language. See also [[BlackLab query tool]].
 
 A few test queries to try while in CorpusQL mode:
-* “de” (the)
-* “de” “dienst” (the service)
-* “.*n” “in” (word ending in ‘n’ followed by “in”)
+* "de" (the)
+* "de" "afspraak" (the service)
+* "de" ".*e" ("de" followed by word ending in ‘e’)
 
 Of course, this is just a tiny toy data set. We will provide larger test sets soon.
 
