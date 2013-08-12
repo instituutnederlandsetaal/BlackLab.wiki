@@ -22,7 +22,7 @@ Of course, you might want to iterate over the results and display them, so a rea
 Queries can be supplied in many different forms, depending on what you’re familiar with:
 
 * Lucene’s own query language;
-* Corpus Query Language, as used by the [http://www.sketchengine.co.uk/ Sketch Engine];
+* Corpus Query Language, as used by the [http://www.sketchengine.co.uk/ Sketch Engine] and IMS Corpus WorkBench (http://cwb.sourceforge.net/);
 * [http://www.loc.gov/standards/sru/specs/cql.html Contextual Query Language], used by many online information retrieval systems;
 * or if you prefer, you can programmatically construct queries out of objects.
 
@@ -37,10 +37,12 @@ Yes, we made sure the features we added don’t compromise Lucene’s impressive
 === Search speed ===
 Here’s a rough indication of current search performance in a corpus with 450M words:
 
-* Most queries will yield the first batch of results in one or two seconds, even when there’s hundreds of thousands of matches. Some types of wildcard queries take a few seconds longer.
+* Most queries will yield the first batch of results in under a second, even when there’s hundreds of thousands of matches. Some types of wildcard queries take a few seconds longer.
 * Sorting a resultset of 100K matches by document title or date takes about 2 seconds.
-* Sorting the same resultset by the words occurring to the right of the match takes about 6 seconds.
-* Grouping a resultset of 800K matches of a wildcard query on matched text (to see how often different words were matched) takes about 10 seconds.
+* Sorting the same resultset by the words occurring to the right of the match takes about 4 seconds.
+* Grouping a resultset of 800K matches of a wildcard query on matched text (to see how often different words were matched) takes about 8 seconds.
+
+Note that search performance is heavily reliant on disk caching (all the forward indices must be in OS cache to achieve maximum search, sort and group performance), so make sure you have plenty of memory.
 
 === Index speed ===
 In addition to the factors mentioned above, indexing speed also depends on the input format used. Here’s two examples:
@@ -57,10 +59,10 @@ If you’re using Solr and are interested in taking advantage of the features th
 == Future plans ==
 We intend to keep improving BlackLab. Here are a some things we intend to work on:
 
-* Make adding new input formats easier. It’s not that hard right now if you adapt one of the existing DocIndexer classes, but it could be better.
-* Add more advanced search features, like finding a word at the beginning of a sentence, or a search within the matches of a previous search.
+* Make adding new input formats easier. It's quite easy already, but we may adopt a more data-driven approach in the future, so you only have to write a configuration file.
+* Add more advanced search features, like being able to specify context-sensitive constraints in your query.
 * Further improve search speed and reduce the amount of memory required.
-* Experiment with distributed indexing/searching, to search multiple corpora with one query or speed up searching/sorting for a single corpus.
+* Experiment with distributed searching, to search multiple corpora with one query or speed up searching/sorting for a single corpus.
 * Add the ability to dynamically update documents in the index, so you don’t have to re-index the entire set if one document changes.
 
 
