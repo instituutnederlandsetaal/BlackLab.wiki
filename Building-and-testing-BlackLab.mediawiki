@@ -73,10 +73,14 @@ try {
     // Execute the TextPattern
     Hits hits = searcher.find(pattern);
 
-    // Limit the results to the ones we want to show now
+    // Sort the hits by the words to the left of the matched text
+    HitProperty sortProperty = new HitPropertyLeftContext(searcher);
+    hits.sort(sortProperty);
+
+    // Limit the results to the ones we want to show now (i.e. the first page)
     HitsWindow window = hits.window(0, 20);
 
-    // Iterate over results and display them
+    // Iterate over window and display the hits
     for (Hit hit: window) {
         Concordance conc = hits.getConcordance(hit);
         // Strip out XML tags for display.
