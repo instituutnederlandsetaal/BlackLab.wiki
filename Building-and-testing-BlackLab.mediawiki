@@ -68,7 +68,7 @@ try {
     corpusQlQuery = corpusQlQuery.replaceAll("'", "\"");
 
     // Parse your query to get a TextPattern
-    TextPattern pattern = CorpusQueryLanguageParser.parse("");
+    TextPattern pattern = CorpusQueryLanguageParser.parse(corpusQlQuery);
 
     // Execute the TextPattern
     Hits hits = searcher.find(pattern);
