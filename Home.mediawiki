@@ -11,7 +11,7 @@ More information:
 * [[Frequently Asked Questions]]
 * [[Building and testing BlackLab|Build and test it yourself]] (it's easy, promise!)
 * [[Example application|The example application explained in detail]]
-* [[Building and testing BlackLab|Javadoc]]
+* [[Building and testing BlackLab|Get the Javadoc]]
 * [[BlackLab blog]]
 * Follow [https://twitter.com/BlackLabINL @BlackLabINL] on Twitter!
 * For technical questions, contact Jan Niestadt (jan.niestadt@inl.nl) or Valentijn Geirnaert (valentijn.geirnaert@inl.nl)
