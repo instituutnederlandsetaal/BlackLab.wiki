@@ -1,3 +1,5 @@
+Note: for an even simpler example, see [[Building and testing BlackLab]].
+
 Included in the library is a simple application that demonstrates indexing and searching all in one. Note that you would normally have two separate applications doing these two tasks.
 
 The example application can be found in the nl.inl.blacklab.example package. The main class is Example. The application is fairly well-commented, but we'll give a quick overview here as well.
