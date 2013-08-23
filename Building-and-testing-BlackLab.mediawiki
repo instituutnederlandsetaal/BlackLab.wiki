@@ -18,18 +18,16 @@ The Ant build will automatically generate up-to-date Javadocs for BlackLab.
 The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using [http://www.eclipse.org/egit/ EGit]) and build it from there.
 
 === CQL parser generation using JavaCC ===
-The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. 
-
-Then you should use Ant to build the ‘parsers’ target.
+The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. Then you should use Ant to build the ‘parsers’ target.
 
 == Testing the library ==
 
 === Indexing the test data ===
-A very small set of test data in various formats is provided in the test-data/input directory. To index one of these files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
+A very small set of (Dutch) test data in various formats is provided in the test-data/input directory. To index one of these files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
 
-  java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool --create ../test-data/index "../test-data/input/TEI P4.xml" teip4
+  java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool create ../test-data/index "../test-data/input/TEI P4.xml" teip4
 
-The 'IndexTool' tool takes an index directory, input file(s) and an input format, as well as optional options. Start the IndexTool without parameters to see all the options. If you specify a directory as the input, it is scanned recursively. You can also specify a file glob (such as *.xml). If you want to test with a larger dataset or a format that is not currently supported, drop us a line (jan.niestadt@inl.nl).
+The 'IndexTool' tool takes a command (create, add or delete), an index directory, input file(s) and an input format. Start the IndexTool without parameters for help information. If you specify a directory as the input, it is scanned recursively. You can also specify a file glob (such as *.xml) or a single file. If you want to test with a larger dataset or a file format that is not currently supported, drop us a line and we'll be happy to help (jan.niestadt@inl.nl).
 
 Executing the above command will create a new directory under the test-data directory called ‘index’. This is the BlackLab index.
 
@@ -38,23 +36,57 @@ To use the BlackLab query tool to search this index, type:
 
   java -jar BlackLab.jar ../test-data/index
 
-The query tool will start in CorpusQL mode. You can type “sw” to switch to the other modes. Some help will be printed about each query language. See also [[BlackLab query tool]].
+The query tool will start in CorpusQL mode. You can type “sw” to switch to the other mode (Lucene query syntax). For more information, see [[BlackLab query tool]].
 
 A few test queries to try while in CorpusQL mode:
 * "de" (the)
-* "de" "afspraak" (the service)
+* "de" "afspraak" (the agreement)
 * "de" ".*e" ("de" followed by word ending in ‘e’)
 
-Of course, this is just a tiny toy data set. We will provide larger test sets soon.
+Of course, this is just a tiny toy data set. We will eventually try to provide a larger test set; contact us if you're interested.
 
 === Anatomy of a BlackLab application ===
 
 Here’s the basic structure of a BlackLab search application, to give you an idea of where to look in the source code and documentation (note that we leave nl.inl.blacklab out of the package names for brevity):
 
-# Instantiate a search.Searcher object. This provides the main BlackLab API.
+# Call Searcher.open() to instantiate a search.Searcher object. This provides the main BlackLab API.
 # Construct a search.TextPattern structure that represents your query. You may want to do this from a query parser, or use one of the query parsers supplied with BlackLab (queryParser.corpusql.CorpusQueryLanguageParser, …).
-# Call the Searcher.find() method to translate the TextPattern into a standard Lucene SpanQuery, execute it, and collect the hits in a search.Hits object. Each of these steps may also be done manually if you wish to have more control over the process.
+# Call the Searcher.find() method to execute the TextPattern and return a search.Hits object. (Internally, this translates the TextPattern into a Lucene SpanQuery, executes it, and collects the hits. Each of these steps may also be done manually if you wish to have more control over the process)
 # Sort or group the results, using Hits.sort() or the search.grouping.ResultsGrouper class and a search.grouping.HitProperty object to indicate the sorting/grouping criteria.
 # Select a few of your Hits to display by wrapping them in a search.HitsWindow.
 # Loop over the HitsWindow and display each hit.
 # Close the Searcher object.
+
+The above in code:
+<pre>
+// Open your index
+Searcher searcher = Searcher.open(new File("/home/zwets/testindex"));
+try {
+    // NOTE: we use single quotes here to keep the example readable,
+    // but CQL only uses double quotes, so we do a replace.
+    String corpusQlQuery = "'the' [pos='adj.*'] 'brown' 'fox' ";
+    corpusQlQuery = corpusQlQuery.replaceAll("'", "\"");
+
+    // Parse your query to get a TextPattern
+    TextPattern pattern = CorpusQueryLanguageParser.parse("");
+
+    // Execute the TextPattern
+    Hits hits = searcher.find(pattern);
+
+    // Limit the results to the ones we want to show now
+    HitsWindow window = hits.window(0, 20);
+
+    // Iterate over results and display them
+    for (Hit hit: window) {
+        Concordance conc = hits.getConcordance(hit);
+        // Strip out XML tags for display.
+        String left = XmlUtil.xmlToPlainText(conc.left);
+        String hitText = XmlUtil.xmlToPlainText(conc.hit);
+        String right = XmlUtil.xmlToPlainText(conc.right);
+        System.out.printf("%45s[%s]%s\n", left, hitText, right);
+    }
+
+} finally {
+    searcher.close();
+}
+</pre>
