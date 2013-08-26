@@ -10,3 +10,5 @@ BlackLab features include:
 [[Try BlackLab online]]!
 
 [https://github.com/INL/BlackLab/wiki/Frequently-Asked-Questions#wiki-Who_uses_it Who uses BlackLab?]
+
+[[Roadmap|Future plans]]
