@@ -1,28 +1,26 @@
 == About the query tool ==
 
-The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using three different query languages (confusingly, two of them are both known as “CQL”):
+The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using two different query languages:
 
 * Lucene Query Language, the query parser supplied with Lucene. A familiar syntax for including/excluding terms, similar to how many search engines operate.
-* The Corpus Query Language, aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine .
-* The Contextual Query Language, the information retrieval language developed and maintained by the US Library of Congress .
+* The Corpus Query Language, aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine.
 
 Note that not all features of each query language are supported yet, but the basics are.
 
 == Paging, sorting and grouping ==
-As a first query, type "stad" (city) and press Enter. The first twenty hits for this query are shown.
+As a first query, type "de" (the) and press Enter. The first twenty hits for this query are shown.
 To page through the results, use the commands “next” and “previous” (or their one-letter abbreviations). You can also change the number of hits displayed per page by using the “pagesize” command followed by a number.
 
-You can sort the hits using the command “sort <criterium>”. The criterium can be “match”, “left” or “right”. “match” sorts by matched text, “left” sorts by left context (the text to the left of the matched text), and “right” sorts by right context.
+You can sort the hits using the command “sort <criterium>”. The criterium can be “match”, “left” or “right”. “match” sorts by matched text, “left” sorts by left context (the text to the left of the matched text), and “right” sorts by right context. You can also specify a property to sort on, e.g. word, lemma, or pos. If you don't specify this, hits will be sorted by word.
 
-You can group the hits using “group <criterium>”. Valid values are again “match”, “left” or “right”. Here, “left” and “right” group on the single word occurring to the left or right of the matched text.
+You can group the hits using “group <criterium>”. Valid values are again “match”, “left” or “right”. Here, “left” and “right” group on the single word occurring to the left or right of the matched text. Just like sort, you can optionally specify a property (word, lemma, pos) to group on. Word is the default.
+
 Once you group hits, you enter group mode. The groups are displayed in columns: group number, group size and group identity. If there are many groups, you can page through the groups using the same command as for hits. You can also sort the groups by “identity” or “size”.
 
 To examine the hits in a group, enter “group n”, where n is the group number displayed at the beginning of the line (the second number is the group size). To leave group mode and go back to showing all hits, enter “hits”. To get back to group mode, enter “groups”.
 
 == Corpus Query Language ==
-The demo starts out in Lucene mode. More interesting searches are possible with the Corpus Query Language. Enter the command “switch” to switch to the Corpus Query Language.
-
-The Corpus Query Language expresses queries as sequences of token queries. It is therefore mainly useful to find specific types of phrases in a larger text.
+The demo starts out in Corpus Query Language mode, which is the most powerful of the two supported languages. The Corpus Query Language expresses queries as sequences of token queries. It is therefore mainly useful to find specific types of phrases in a larger text.
 
 An example of a simple query (note that the quotes are required):
 
@@ -102,7 +100,7 @@ Locations starting with "de":
 Grouping
  group match
  group match lemma
- group match type
+ group match pos
 
 Sorting
  sort left
