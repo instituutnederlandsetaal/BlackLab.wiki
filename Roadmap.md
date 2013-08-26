@@ -9,4 +9,5 @@
 * Improve the updateability of the index: let the content store reuse free space. Provide compacting operations for forward index and content store.
 * Improve testability of the library, add more unit tests (i.e. Searcher should be an abstract base class so you can implement a stub version for testing stuff that requires a Searcher)
 * Experiment with distributed searching, to search multiple corpora with one query or speed up searching/sorting for a single corpus.
+* Random sampling of large resultsets
 * Many little features and improvements.
