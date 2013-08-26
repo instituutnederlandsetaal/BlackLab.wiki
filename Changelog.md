@@ -4,7 +4,7 @@
 * Sorting/grouping on multiple properties now works correctly. Use HitPropertyMultiple.
 * You can now sort/group (case-/accent-) sensitively or insensitively.
 * You can now easily get a larger snippet of context around a single hit (say, 100 words before and after the hit). Call Hits.getConcordance(String, Hit, int) for this purpose.
-* Indexing classes now work using element handlers, making them much more readable. Supporting a new file format has become simpler as a result of this. TEI P4 and FoLiA indexing classes are included with BlackLab now. See nl.inl.blacklab.indexers package.
+* Indexing classes now work using element handlers, making them much more readable. Supporting a new file format has become simpler as a result of this. TEI P4/P5 and FoLiA indexing classes are included with BlackLab now. See nl.inl.blacklab.indexers package.
 * It is now possible to delete documents from your index. The forward indices will reuse the free space for new documents.
 * The Hits class should be thread-safe now. This makes several things possible: paging through hits without re-executing the query and quickly displaying the first few hits while a background thread fetches the rest. You can even display a running counter while hits are being fetched.
 * nl.inl.blacklab.tools.IndexTool is a new generic indexing tool. It is command-line utility that lets you create new indices, add documents to them and delete them again. Indexing can be customized via commandline parameters and/or a properties file. Pass --help for more info.
