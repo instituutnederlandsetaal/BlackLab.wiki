@@ -3,7 +3,7 @@ BlackLab is a good choice if you want to search a large body of text, possibly a
 
 With BlackLab, you can search for complex patterns of words (e.g. “find all nouns preceded by two or three adjectives”). It can accurately highlight matches (not just simple terms) in the original document or show them in a keyword-in-context (KWIC) view. It can quickly sort or group large result sets based on several criteria, including the exact words matched or words surrounding the match. It can also search inside specific XML tags, so you can search for people or places, for example.
 
-BlackLab supports a few XML input formats right now, including [http://www.loc.gov/standards/alto/ ALTO] and [http://www.tei-c.org/index.xml TEI]. Adding support for a new input format isn’t that hard. Right now, you have to write a single class to support a new format. In the future, we’d like to make it even easier: just write one configuration file.
+BlackLab supports a few XML input formats right now, including [http://www.tei-c.org/index.xml TEI], [http://www.loc.gov/standards/alto/ ALTO] and [http://proycon.github.io/folia/ FoLiA]. Adding support for a new input format [[Add a new input format|is pretty easy]].
 
 == Who uses it? ==
 * The Institute of Dutch Lexicology ([http://www.inl.nl/ INL]) is developing BlackLab and uses it for their corpus search applications, such as [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html Corpus Gysseling] and, soon, a 500M+ token corpus of contemporary Dutch.
