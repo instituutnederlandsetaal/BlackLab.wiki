@@ -1,4 +1,4 @@
-# Roadmap for BlackLab 2.0
+# Plans for BlackLab 2.0
 * Integrate improvements and suggestions from the community (indexers, parsers, features, …?) (mail me at jan.niestadt@inl.nl)
 * Lucene 4.0 support
 * Make the content store optional, and make it easier for applications to provide their own way of accessing the original content (for hits highlighting).
