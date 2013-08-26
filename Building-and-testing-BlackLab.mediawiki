@@ -25,7 +25,7 @@ The generated parsers are included in the source repository, but if you want to 
 === Indexing the test data ===
 A very small set of (Dutch) test data in various formats is provided in the test-data/input directory. To index one of these files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
 
-  java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool create ../test-data/index "../test-data/input/TEI P4.xml" teip4
+  java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool create ../test-data/index "../test-data/input/TEI P4.xml" tei
 
 The 'IndexTool' tool takes a command (create, add or delete), an index directory, input file(s) and an input format. Start the IndexTool without parameters for help information. If you specify a directory as the input, it is scanned recursively. You can also specify a file glob (such as *.xml) or a single file. If you want to test with a larger dataset or a file format that is not currently supported, drop us a line and we'll be happy to help (jan.niestadt@inl.nl).
 
