@@ -57,14 +57,7 @@ If you’re using Solr and are interested in taking advantage of the features th
 
 
 == Future plans ==
-We intend to keep improving BlackLab. Here are a some things we intend to work on:
-
-* Make adding new input formats easier. It's quite easy already, but we may adopt a more data-driven approach in the future, so you only have to write a configuration file.
-* Add more advanced search features, like being able to specify context-sensitive constraints in your query.
-* Further improve search speed and reduce the amount of memory required.
-* Experiment with distributed searching, to search multiple corpora with one query or speed up searching/sorting for a single corpus.
-* Add the ability to dynamically update documents in the index, so you don’t have to re-index the entire set if one document changes.
-
+We intend to keep improving BlackLab. For an overview of our future plans, check the [[Roadmap]].
 
 == More questions? ==
 For technical questions about BlackLab, contact Jan Niestadt (jan.niestadt@inl.nl) or Valentijn Geirnaert (valentijn.geirnaert@inl.nl).
