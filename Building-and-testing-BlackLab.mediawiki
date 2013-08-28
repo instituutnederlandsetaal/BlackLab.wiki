@@ -25,7 +25,7 @@ The generated parsers are included in the source repository, but if you want to 
 === Indexing the test data ===
 For a quick test, a very small set (a few hundred words at most) of Dutch test data in various formats is provided in the test-data/input directory. (If you want to test with a larger, English test set, see "Indexing the Brown corpus" below)
 
-To index one of the tiny test data files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
+To index one of the tiny test data files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows and using an older version of Java, you may have to replace the semicolon in the classpath with a colon):
 
   java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool create ../test-data/index "../test-data/input/TEI P4.xml" tei
 
