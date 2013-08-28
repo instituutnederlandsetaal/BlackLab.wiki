@@ -1,9 +1,10 @@
 == About the query tool ==
 
-The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using two different query languages:
+The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using different query languages:
 
-* Lucene Query Language, the query parser supplied with Lucene. A familiar syntax for including/excluding terms, similar to how many search engines operate.
-* The Corpus Query Language, aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine.
+* The [http://trac.sketchengine.co.uk/wiki/SkE/CorpusQuerying Corpus Query Language], aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine.
+* Lucene Query Language, the query parser supplied with Lucene. A [http://lucene.apache.org/core/2_9_4/queryparsersyntax.html familiar syntax] for including/excluding terms, similar to how many search engines operate.
+* The Contextual Query Language (SRU CQL) (EXPERIMENTAL), a [http://zing.z3950.org/cql/intro.html query language] used by libraries around the world.
 
 Note that not all features of each query language are supported yet, but the basics are.
 
@@ -20,7 +21,7 @@ Once you group hits, you enter group mode. The groups are displayed in columns: 
 To examine the hits in a group, enter “group n”, where n is the group number displayed at the beginning of the line (the second number is the group size). To leave group mode and go back to showing all hits, enter “hits”. To get back to group mode, enter “groups”.
 
 == Corpus Query Language ==
-The demo starts out in Corpus Query Language mode, which is the most powerful of the two supported languages. The Corpus Query Language expresses queries as sequences of token queries. It is therefore mainly useful to find specific types of phrases in a larger text.
+The demo starts out in Corpus Query Language mode, which is the most powerful of the supported languages. The Corpus Query Language expresses queries as sequences of token queries. It is therefore mainly useful to find specific types of phrases in a larger text.
 
 An example of a simple query (note that the quotes are required):
 
