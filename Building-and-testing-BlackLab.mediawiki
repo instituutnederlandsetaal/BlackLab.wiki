@@ -17,13 +17,15 @@ To generate Javadocs, build the 'javadoc' target (Execute the "ant javadoc" comm
 === Building from Eclipse ===
 The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using [http://www.eclipse.org/egit/ EGit]) and build it from there.
 
-=== CQL parser generation using JavaCC ===
+=== Optional: CQL parser generation using JavaCC ===
 The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. Then you should use Ant to build the ‘parsers’ target ("ant parsers").
 
 == Testing the library ==
 
 === Indexing the test data ===
-A very small set of (Dutch) test data in various formats is provided in the test-data/input directory. To index one of these files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
+For a quick test, a very small set (a few hundred words at most) of Dutch test data in various formats is provided in the test-data/input directory. (If you want to test with a larger, English test set, see "Indexing the Brown corpus" below)
+
+To index one of the tiny test data files, build BlackLab as described above and change to the ‘dist’ directory. Then run the following command (if on Windows, replace the colon in the classpath with a semicolon):
 
   java -cp "BlackLab.jar;lib" nl.inl.blacklab.tools.IndexTool create ../test-data/index "../test-data/input/TEI P4.xml" tei
 
