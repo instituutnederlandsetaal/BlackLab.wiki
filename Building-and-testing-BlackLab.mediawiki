@@ -58,7 +58,7 @@ This should only take a few minutes at most. When it's done, start the QueryTool
 
   java -cp "/path/to/BlackLab.jar;/path/to/lib" nl.inl.blacklab.tools.QueryTool index
 
-The QueryTool itself gives some useful example searches that yield results in the Brown corpus.
+The QueryTool itself gives some useful example searches that yield results in the Brown corpus. After executing a search, if you want to get more of a feel for what kinds of matches were found, try grouping by matched text using the command "group match". Then, if you want to view one of the groups, use "group ''n''". Type "help" for more commands.
 
 === Anatomy of a BlackLab application ===
 
