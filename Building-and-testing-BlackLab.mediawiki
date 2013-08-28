@@ -62,7 +62,7 @@ This should only take a few minutes at most. When it's done, start the QueryTool
 
 The QueryTool itself gives some useful example searches that yield results in the Brown corpus. After executing a search, if you want to get more of a feel for what kinds of matches were found, try grouping by matched text using the command "group match". Then, if you want to view one of the groups, use "group ''n''". Type "help" for more commands.
 
-=== Anatomy of a BlackLab application ===
+== Anatomy of a BlackLab application ==
 
 Here’s the basic structure of a BlackLab search application, to give you an idea of where to look in the source code and documentation (note that we leave nl.inl.blacklab out of the package names for brevity):
 
