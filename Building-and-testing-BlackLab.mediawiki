@@ -52,6 +52,8 @@ The [http://en.wikipedia.org/wiki/Brown_Corpus Brown corpus] is a corpus compile
 
 To index and query the Brown corpus using BlackLab, create a directory 'brown' in a convenient location. Then download the [https://github.com/INL/BlackLab/wiki/https://github.com/INL/BlackLab/wiki/brownCorpus.lemmatized.xml.zip corpus zip file] and place it in a subdirectory called 'input' (there is no need to unzip it; BlackLab can index zip files directly).
 
+(NOTE: if you hadn't yet downloaded and built BlackLab, see above and do so now)
+
 Now, from the brown directory, run the IndexTool to index the corpus (replace "/path/to/" with the dist directory that the BlackLab JAR was built in):
 
   java -cp "/path/to/BlackLab.jar;/path/to/lib" nl.inl.blacklab.tools.IndexTool create index input tei
