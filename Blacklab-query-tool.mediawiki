@@ -1,12 +1,17 @@
 == About the query tool ==
 
-The BlackLab query tool is a simple command-line search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using different query languages:
+The BlackLab query tool is a simple command-driven search tool that provides a demonstration of the querying features of BlackLab. It allows you to search an index using different query languages:
 
 * The [http://trac.sketchengine.co.uk/wiki/SkE/CorpusQuerying Corpus Query Language], aimed at finding linguistic patterns in large text corpora. This was developed at the University of Stuttgard for the IMS Corpus Workbench (CWB) and is used in other corpus search systems as well, notably the Lexicom Sketch Engine.
 * Lucene Query Language, the query parser supplied with Lucene. A [http://lucene.apache.org/core/2_9_4/queryparsersyntax.html familiar syntax] for including/excluding terms, similar to how many search engines operate.
 * The Contextual Query Language (SRU CQL) (EXPERIMENTAL), a [http://zing.z3950.org/cql/intro.html query language] used by libraries around the world.
 
 Note that not all features of each query language are supported yet, but the basics are.
+
+== Online and offline ==
+You can use the QueryTool [http://gysseling.corpus.taalbanknederlands.inl.nl/QueryTool/ online] to search Corpus Gysseling, a small corpus of historic Dutch (there is also a simpler, more user-friendly interface on this corpus [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html here]).
+
+You can also use the QueryTool offline to search your own data set by running it from the commandline. To learn how to quickly index and search the famous Brown corpus, see [[Building and testing BlackLab]].
 
 == Paging, sorting and grouping ==
 As a first query, type "de" (the) and press Enter. The first twenty hits for this query are shown.
