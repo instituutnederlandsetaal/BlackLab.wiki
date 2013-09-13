@@ -51,10 +51,9 @@ In addition to the factors mentioned above, indexing speed also depends on the i
 
 
 == Can I use BlackLab with Solr? ==
-Probably yes, but we need more information! At INL, we don’t use Solr, opting instead to work with Lucene directly. But we have looked at Solr and tried to design BlackLab such that the two could conceivably be used together. We haven’t had a chance to test this, however.
+It's definitely possible, but we haven't done so at INL (we use Lucene directly without a Solr layer). We know people at other institutes are integrating BlackLab functionality into their Solr setup. We will probably be able to say more about this soon.
 
-If you’re using Solr and are interested in taking advantage of the features that BlackLab provides, drop us a line (see below).
-
+If you’re using Solr and are interested in taking advantage of the features that BlackLab provides, drop us a line (see below)!
 
 == Future plans ==
 We intend to keep improving BlackLab. For an overview of our future plans, check the [[Roadmap]].
