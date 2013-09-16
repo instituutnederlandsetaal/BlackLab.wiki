@@ -20,6 +20,9 @@ We've also had code for indexing formats like TEI and FoLiA, but it wasn't yet p
 
 However, adding or improving support for input formats has become much easier. Before, you had to really dive into the inner workings of BlackLab to fully grasp how to index a new file format. Now, you just have to write a few simple handlers for element types and you’re good to go. Default handlers are supplied and you can look at the supplied indexers to see how to achieve specific things. The [[Add a new input format|introductory guide]] to writing an indexer should also be helpful. If you have any questions, contact me (see below).
 
+== OpenSoNaR & WhiteLab ==
+The recently approved OpenSoNaR project will use BlackLab to provide end users with a search interface on the SoNaR-500 reference corpus of contemporary written Dutch. The front-end will be called WhiteLab and will eventually be open sourced. OpenSoNaR is a project of the University of Tilburg and INL. More information about OpenSoNaR can be found in the [http://www.clarin.nl/sites/default/files/CLARIN%20NL%20Annual%20Report%202012%20130429.pdf CLARIN Annual Report 2012].
+
 == Performance: search in a snap ==
 I'm happy to report that BlackLab performance has improved in several areas.
 
@@ -40,4 +43,4 @@ The QueryTool is a useful debugging aid. It lets you try out BlackLab and test y
 == Past, present and future ==
 Want to know about every recent improvement in BlackLab? Check out the [[changelog]] page. Or, if you'd rather look to the future, the [[roadmap]] gives a good overview of where we're headed.
 
-If you have any questions about BlackLab, or suggestions of course, don't hesitate to contact me at jan.niestadt@inl.nl. Nothing makes me happier than happy BlackLab users! :-)
+If you have any questions about BlackLab, or suggestions of course, don't hesitate to contact me at jan.niestadt@inl.nl. Also, I will be at eLex 2013 in Tallinn in October, so if you're going there as well, we can meet to talk shop!
