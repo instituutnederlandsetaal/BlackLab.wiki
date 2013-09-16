@@ -43,4 +43,4 @@ The QueryTool is a useful debugging aid. It lets you try out BlackLab and test y
 == Past, present and future ==
 Want to know about every recent improvement in BlackLab? Check out the [[changelog]] page. Or, if you'd rather look to the future, the [[roadmap]] gives a good overview of where we're headed.
 
-If you have any questions about BlackLab, or suggestions of course, don't hesitate to contact me at jan.niestadt@inl.nl. Also, I will be at eLex 2013 in Tallinn in October, so if you're going there as well, we can meet to talk shop!
+If you have any questions about BlackLab, or suggestions of course, don't hesitate to contact me at '''jan.niestadt@inl.nl'''. Also, I will be at eLex 2013 in Tallinn in October, so if you're going there as well, we can meet to talk shop!
