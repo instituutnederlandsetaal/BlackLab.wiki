@@ -2,7 +2,7 @@
 
 
 '''(August 2013)'''<br/>
-Hi everyone! More and more people are (thinking of) using BlackLab, and I wanted to keep you all up to date. Hence this simple newsletter with a quick overview of the latest BlackLab developments.
+Hi everyone! More and more people are (thinking of) using BlackLab, and I wanted to keep you all up to date. Hence this newsletter with a quick overview of the latest BlackLab developments.
 
 == Letters as Loot: a glimpse into the past ==
 The INL has put a new BlackLab-based application online: Letters as Loot! 
