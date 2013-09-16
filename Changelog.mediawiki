@@ -10,7 +10,7 @@
 * nl.inl.blacklab.tools.IndexTool is a new generic indexing tool. It is command-line utility that lets you create new indices, add documents to them and delete them again. Indexing can be customized via commandline parameters and/or a properties file. Pass --help for more info.
 * QueryTool, the command-line search tool and demonstration program, has been improved with many little features, including a performance test mode.
 * Long-running queries may be interrupted using Thread.interrupt(); this will stop the gathering of hits and return control to the caller.
-* Hacked in (very) experimental SRU CQL (Contextual Query Language) support. Not working right yet, still needs a bit of love. :-)
+* Hacked in (very) experimental SRU CQL (Contextual Query Language) support. Still needs a bit more love though. :-)
 
 === Performance-/memory-related ===
 * Concordances (for KWIC views) are constructed using the forward indices now (including the one for the new ‘punct’ property, containing punctuation and whitespace between words – if you created your own indexer, it pays to update it to include this property). Before they were constructed using the content store, but this method is much faster and more disk cache friendly. 
