@@ -10,13 +10,13 @@
 * nl.inl.blacklab.tools.IndexTool is a new generic indexing tool. It is command-line utility that lets you create new indices, add documents to them and delete them again. Indexing can be customized via commandline parameters and/or a properties file. Pass --help for more info.
 * QueryTool, the command-line search tool and demonstration program, has been improved with many little features, including a performance test mode.
 * Long-running queries may be interrupted using Thread.interrupt(); this will stop the gathering of hits and return control to the caller.
+* Hacked in (very) experimental SRU CQL (Contextual Query Language) support. Not working right yet, still needs a bit of love. :-)
 
 === Performance-/memory-related ===
 * Concordances (for KWIC views) are constructed using the forward indices now (including the one for the new ‘punct’ property, containing punctuation and whitespace between words – if you created your own indexer, it pays to update it to include this property). Before they were constructed using the content store, but this method is much faster and more disk cache friendly. 
 * Startup speed has been improved, and there is an option to automatically “warm up” forward indices (i.e. prime the disk cache) in a background thread on startup. Enable this by calling Searcher.setAutoWarmForwardIndices(true); before constructing a Searcher object. This may become the default behaviour in future versions.
 * Applications have more control over the maximum number of hits to retrieve, and the maximum hits to count. “Unlimited” is also an option. By default, no more than 1M hits are retrieved, but all hits are counted.
 * Several types of queries (notably, phrase searches) have been sped up using the ‘guarantee’ methods in BLSpans to determine when certain operations can be skipped.
-* Hacked in (very) experimental SRU CQL (Contextual Query Language) support. Not working right yet, still needs a bit of love. :-)
 * Several other small improvements in performance and memory use.
 
 === Other ===
