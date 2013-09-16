@@ -1,3 +1,6 @@
+'''NOTE:''' if you want to receive an email alert for this newsletter, drop me a line at jan.niestadt@inl.nl.
+
+
 '''(August 2013)'''<br/>
 Hi everyone! More and more people are (thinking of) using BlackLab, and I wanted to keep you all up to date. Hence this simple newsletter with a quick overview of the latest BlackLab developments.
 
