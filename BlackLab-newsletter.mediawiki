@@ -5,7 +5,7 @@
 Hi everyone! More and more people are (thinking of) using BlackLab, and I wanted to keep you all up to date. Hence this newsletter with a quick overview of the latest BlackLab developments.
 
 == Letters as Loot: a glimpse into the past ==
-The INL has put a new BlackLab-based application online: Letters as Loot! 
+The INL has put a new BlackLab-based application online: "Letters as Loot"! 
 
 This consists of approximately 40,000 Dutch letters from the 17th-19th centuries, sent home by sailors from abroad but also vice versa by those staying behind to keep in touch with their loved ones. A fascinating collection and priceless material for historical linguists. [http://brievenalsbuit.inl.nl/zeebrieven/page/project Read more about the project] or [http://brievenalsbuit.inl.nl/zeebrieven/page/search start searching the letters].
 
