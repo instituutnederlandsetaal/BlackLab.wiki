@@ -7,7 +7,7 @@ Hi everyone! More and more people are (thinking of) using BlackLab, and I wanted
 == Letters as Loot: a glimpse into the past ==
 The INL has put a new BlackLab-based application online: "Letters as Loot"! 
 
-Here you can search a corpus consisting of approximately 40,000 Dutch letters from the 17th-19th centuries, sent home by sailors to keep in touch with their loved ones. A fascinating collection and priceless material for historical linguists. [http://brievenalsbuit.inl.nl/zeebrieven/page/project Read more about the project] or [http://brievenalsbuit.inl.nl/zeebrieven/page/search start searching the letters].
+Here you can search a corpus consisting of approximately 40,000 Dutch letters from the 17th-19th centuries, sent home by sailors to keep in touch with their loved ones. A fascinating collection and priceless material for historical linguists. [http://brievenalsbuit.inl.nl/zeebrieven/page/project Read more about the project] or [http://brievenalsbuit.inl.nl/zeebrieven/page/search start searching the letters] (a few suggested lemma searches: "schip" (ship), "zee" (sea), "lief" (sweet)).
 
 == Large snippets: more context, please ==
 KWIC (keyword in context) views are nice, but they don’t show a lot of the document, so it can be tricky to understand the context of a hit. It would be nice if uses could click on a hit to see a bit more context around it. Say you want to show them 50 words before and after the hit when they click on it. You can easily do this now using Hits.getConcordance(Hit, int). This retrieves a single concordance with a larger context size. See it in action [http://brievenalsbuit.inl.nl/zeebrieven/page/search here]: search for lemma 'schip' (ship) and click on one of the hits for more context.
