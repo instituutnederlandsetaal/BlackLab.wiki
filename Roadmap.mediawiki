@@ -4,6 +4,7 @@
 * Lucene 4.0 support (should speed up regular expression searching, among other things)
 * Make the content store optional, and make it easier for applications to provide their own way of accessing the original content (for hits highlighting).
 * Make it easier to write bug-free threaded applications (Hits class might have to become immutable)
+* Provide a generic web service for indexing and searching, so BlackLab can easily be used from different languages and building new search applications becomes easier.
 * Experiment with a new type of forward index that combines word+pos+lemma, taking less memory and improving performance.
 * Throw more specific Exceptions, use checked Exceptions where it makes sense.
 * Move classes to different packages so some methods that should not be public can be made package-private instead and the packages feel more logical.
