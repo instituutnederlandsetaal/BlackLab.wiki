@@ -1,6 +1,6 @@
-NOTE: in the meantime, we've put another large contemporary corpus online with BlackLab. If you have a CLARIN account, you might want to check out the [http://chn.inl.nl/ Corpus Hedendaags Nederlands].
-
 Corpus Gysseling, a small corpus of historic Dutch (1200-1300), is our first publicly available application (still in beta) using BlackLab: http://tinyurl.com/gysseling
+
+('''NOTE:''' in the meantime, we've put another large contemporary corpus online with BlackLab. If you have a CLARIN account, you might want to check out the [http://chn.inl.nl/ Corpus Hedendaags Nederlands].)
 
 This simple application showcases some features of BlackLab. Here are a few searches you can try:
 
