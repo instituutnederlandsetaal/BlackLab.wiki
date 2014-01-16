@@ -22,7 +22,7 @@ Of course, you might want to iterate over the results and display them, so a rea
 Queries can be supplied in many different forms, depending on what you’re familiar with:
 
 * Lucene’s own query language;
-* Corpus Query Language, as used by the [http://www.sketchengine.co.uk/ Sketch Engine] and IMS Corpus WorkBench (http://cwb.sourceforge.net/);
+* Corpus Query Language, as used by the Sketch Engine and IMS Corpus WorkBench;
 * [http://www.loc.gov/standards/sru/specs/cql.html Contextual Query Language], used by many online information retrieval systems;
 * or if you prefer, you can programmatically construct queries out of objects.
 
