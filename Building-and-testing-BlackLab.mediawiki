@@ -1,7 +1,7 @@
-This page describes the steps necessary to get BlackLab in either binary or source form, generate up-to-date API documentation, test it out, and write your own applications  using it.
+This page describes the steps necessary to get BlackLab in either binary or source form, generate the most recent API documentation (more recent than the [http://inl.github.io/BlackLab/javadoc/index.html online Javadocs]), test it out, and write your own applications  using it.
 
 == Getting the source code or binary ==
-If you’d like to test out BlackLab, play around with it, check out the reference documentation and have a look at its internals, you need to get the source code.
+If you’d like to test out BlackLab, play around with it, check out the most recent reference documentation  and have a look at its internals, you need to get the source code.
 
 Alternatively, if you just need a binary (JAR file) right now, you can download it directly. Note however that this may not be the most recent version! [https://github.com/INL/BlackLab/wiki/BlackLab-1.0.zip Download BlackLab 1.0 binary]
 
