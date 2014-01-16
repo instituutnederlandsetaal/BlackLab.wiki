@@ -6,11 +6,11 @@ With BlackLab, you can search for complex patterns of words (e.g. “find all no
 BlackLab supports a few XML input formats right now, including [http://www.tei-c.org/index.xml TEI], [http://www.loc.gov/standards/alto/ ALTO] and [http://proycon.github.io/folia/ FoLiA]. Adding support for a new input format [[Add a new input format|is pretty easy]].
 
 == Who uses it? ==
-* The Institute of Dutch Lexicology ([http://www.inl.nl/ INL]) is developing BlackLab and uses it for their corpus search applications, such as [http://brievenalsbuit.inl.nl/ Letters as loot], [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html Corpus Gysseling] and, soon, a 500M+ token corpus of contemporary Dutch.
+* The Institute of Dutch Lexicology ([http://www.inl.nl/ INL]) is developing BlackLab and uses it for their corpus search applications, such as [http://brievenalsbuit.inl.nl/ Letters as loot], [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html Corpus Gysseling] and the [http://chn.inl.nl/ Corpus Hedendaags Nederlands] (CLARIN login required), a 500M+ token corpus of contemporary Dutch.
 * Several participants in [http://www.clarin.nl/ CLARIN-NL] are working with BlackLab to build interoperable search web services.
 * Phil Burns of Northwestern University has created an [http://devadorner.northwestern.edu/corpussearch/ experimental corpus search] site that's powered by BlackLab. Martin Mueller (Professor of English & Classics) has [https://scalablereading.northwestern.edu/2013/07/23/blacklab-searching-a-tcp-corpus-by-linguistic-and-structural-criteriq/ written] about his experiences with the application.
 * [http://www.nederlab.nl/ NederLab], a cooperation between many Dutch language-related organizations, is running a BlackLab experiment.
-* The OpenSONAR project, starting in the 2nd half of 2013, is evaluating BlackLab for providing a search interface on the SONAR corpus.
+* The OpenSONAR project is using BlackLab to provide a search interface on the SONAR corpus.
 * If you're using BlackLab, let me know (jan.niestadt@inl.nl), I'd like to mention your project here!
 
 
