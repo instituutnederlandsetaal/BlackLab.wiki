@@ -36,6 +36,8 @@ The daemon will start up and will take a while to load all files into disk cache
   sudo vmtouch -v fi_contents%word/tokens.dat fi_contents%lemma/tokens.dat fi_contents%pos/tokens.dat fi_contents%punct/tokens.dat
 
 == Source code ==
+Here's the modified source code in full, as well as the Makefile needed to build it.
+
 Makefile: (make sure to replace the 8 spaces with a tab character, or it won't work!)
 <pre>
 # If you just type 'make', build the debug version
@@ -164,7 +166,7 @@ int o_lockall=0;
 int o_daemon=0;
 int o_followsymlinks=0;
 int o_ignorehardlinkeduplictes=0;
-size_t o_max_file_size=500*1024*1024;
+size_t o_max_file_size=3L*1024*1024*1024;
 int o_wait=0;
 
 int exit_pipe[2];
