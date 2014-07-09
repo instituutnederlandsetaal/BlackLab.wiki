@@ -17,4 +17,4 @@ JAVACMD="java -Xmx2000M -cp .:$JAVA_LIBS"
 $JAVACMD nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT
 </pre>
 
-(TODO: write more; include link to Brown corpus)
+See also [[Building and testing BlackLab#Indexing_the_Brown_corpus|Indexing the Brown corpus]]
