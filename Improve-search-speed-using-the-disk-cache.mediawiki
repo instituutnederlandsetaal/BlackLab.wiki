@@ -1,4 +1,4 @@
-We use a tool called vmtouch to make sure our forward indices stay in the operating system's disk cache. This primarily affects sorting and grouping operations, as well as making (large amounts of) KWICs.
+We use a tool called [http://hoytech.com/vmtouch/ vmtouch] written by Doug Hoyte to make sure our forward indices stay in the operating system's disk cache. This primarily affects sorting and grouping operations, as well as making (large amounts of) KWICs.
 
 vmtouch is a tool that can "lock" a file in disk cache. It benefits applications that need to perform fast random access to large files (i.e. several gigabytes). Corpus search applications fall into this domain: they need random access to the "forward index" component of the index to do fast sorting and grouping.
 
