@@ -4,9 +4,9 @@ Here's a simple example script that shows how to run the IndexTool (assuming Bla
 
 <pre>
 # What to index and where to put it
-INDEXDIR=/data/mycorpus/index
 INPUTDIR=/data/mycorpus/input
 FORMAT=tei
+INDEXDIR=/data/mycorpus/index
 
 # Run the IndexTool
 java -Xmx2000M -cp BlackLab.jar:lib nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT
