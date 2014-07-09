@@ -11,7 +11,7 @@ JAVA_LIBS=lib/BlackLab.jar:lib/commons-compress-1.5.jar:lib/log4j-1.2.15.jar:$LU
 JAVACMD="java -Xmx2000M -cp .:$JAVA_LIBS"
 
 # Run the IndexTool
-$JAVACMD nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT 2>&1 | tee $LOG_FILE
+$JAVACMD nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT
 </pre>
 
 (TODO: write more; include link to Brown corpus)
