@@ -65,8 +65,32 @@ You can group sequences of tokens with parentheses and apply operators to the wh
 
 This would find, for example "a man, a plan, a canal!" (A note about punctuation: in BlackLab, punctuation tends to not be indexed as a separate token, but as a token property - CWB and Sketch Engine tend to index punctuation as a separate token instead. This affects how you write your queries, of course)
 
-= Matching XML tags =
+= Matching XML elements =
 
+Corpus Query Language allows you to find text in relation to XML elements that occur in it. For example, to find sentences starting with "the", use:
 
+ <s> "the"
+
+Similarly, to find sentences ending in "that", use:
+
+ "that" </s>
+
+You can also search for words occurring inside a specific element. Say you've run named entity recognition on your data and all person names are surrounded with the <person/> element. To find the word "baker" as part of a person's name, use:
+
+ "baker" within <person/>
+
+Note that forward slash at the end of the tag. This way of referring to the element means "the whole element". Compare to <person> which means "the element's open tag" and </person> which means "the element's close tag".
+
+The above query will just match the word "baker" as part of a person's name. But you're likely more interested in the entire name that contains the word "baker". So, to find those, use:
+
+ <person/> containing "baker"
+
+Or, if you simply want to find all persons, use:
+
+ <person/>
+
+As you can see, the XML element reference is just another query. So as you might have guessed, you can use "within" and "containing" with any other query as well. For example:
+
+ ("the" [pos="ADJ" "man") containing ("tall")
 
 = (WORK IN PROGRESS) =
