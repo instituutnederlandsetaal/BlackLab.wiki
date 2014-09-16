@@ -4,8 +4,8 @@ The basics of Corpus Query Language is the same in all three projects, but in th
 
 This page will introduce the query language and show all features that BlackLab supports. If you want to compare, see [http://cwb.sourceforge.net/files/CQP_Tutorial/ CWB CQL] and [http://www.sketchengine.co.uk/documentation/wiki/SkE/CorpusQuerying Sketch Engine CQL].
 
-= Basics =
-Corpus Query Language is a way to specify a "pattern" you're looking for. A simple pattern is this one:
+= Matching tokens =
+Corpus Query Language is a way to specify a "pattern" of tokens (i.e. words) you're looking for. A simple pattern is this one:
 
  [word="man"]
 
@@ -23,3 +23,25 @@ To search for all words except nouns:
 
  [pos != "NOU"]
 
+The strings between quotes don't have to be plain words or codes; they can contain wildcards. To be precise, they are [http://en.wikipedia.org/wiki/Regular_expression regular expressions], which provide a flexible way of matching strings of text. For example, to find "man" or "woman", use:
+
+ "(wo)?man"
+
+And to find lemmata starting with "under", use:
+
+ [lemma="under.*"]
+
+Explaining regular expression syntax is beyond the scope of this document, but for a complete overview, see [http://www.regular-expressions.info/ here].
+
+= Sequences =
+
+Corpus Query Language allows you to search for sequences of words as well (i.e. phrase searches, but with many more possibilities). To search for the phrase "the tall man", use this query:
+
+ "the" "tall" "man"
+
+It might seem a bit clunky to separately quote each word, but this allow us the flexibility to specify exactly what kinds of words we're looking for. For example, if you want to know all single adjectives used with man (not just "tall"), use this:
+
+ "the|a" [pos="ADJ"] "man"
+
+
+= (WORK IN PROGRESS) =
