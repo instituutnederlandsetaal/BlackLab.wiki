@@ -41,7 +41,32 @@ Corpus Query Language allows you to search for sequences of words as well (i.e. 
 
 It might seem a bit clunky to separately quote each word, but this allow us the flexibility to specify exactly what kinds of words we're looking for. For example, if you want to know all single adjectives used with man (not just "tall"), use this:
 
- "the|a" [pos="ADJ"] "man"
+ "an?|the" [pos="ADJ"] "man"
+
+= Token-level regular expression operators =
+
+Corpus Query Language really shines when you start using the regular expression operators on the individual tokens. If we want to see not just single adjectives applied to "man", but multiple as well:
+
+ "an?|the" [pos="ADJ"]+ "man"
+
+Note the plus after matching the adjective: this says that the preceding part should occur one or more times (* works as well of course, and means "zero or more times", and ? means "zero or one time").
+
+If you want only matches with two or three adjectives, you can do that too:
+
+ "an?|the" [pos="ADJ"]{2,3} "man"
+
+Or two or more adjectives:
+
+ "an?|the" [pos="ADJ"]{2,} "man"
+
+You can group sequences of tokens with parentheses and apply operators to the whole group as well. To search for enumerations of any length of nouns preceded by an article:
+
+ ("an?|the" [pos="NOU"])+
+
+This would find, for example "a man, a plan, a canal!" (A note about punctuation: in BlackLab, punctuation tends to not be indexed as a separate token, but as a token property - CWB and Sketch Engine tend to index punctuation as a separate token instead. This affects how you write your queries, of course)
+
+= Matching XML tags =
+
 
 
 = (WORK IN PROGRESS) =
