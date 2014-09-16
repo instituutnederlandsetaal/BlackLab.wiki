@@ -13,4 +13,13 @@ This simply searches for all occurrences of the word "man". If your corpus inclu
 
  [lemma="search" & pos="NOU"]
 
-This query would match "search" and "searches" where used as a noun. (Of course, your data may contain slightly different part-of-speech tags.) 
+This query would match "search" and "searches" where used as a noun. (Of course, your data may contain slightly different part-of-speech tags.)
+
+The first query could be written even simpler without brackets, because "word" is the default property:
+
+ "man"
+
+To search for all words except nouns:
+
+ [pos != "NOU"]
+
