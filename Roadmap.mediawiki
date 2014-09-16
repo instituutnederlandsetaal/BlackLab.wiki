@@ -1,9 +1,7 @@
 == Plans for BlackLab 2.0 ==
-* Integrate improvements and suggestions from the community (indexers, parsers, features, …?) (mail me at jan.niestadt@inl.nl)
-* Ensure BlackLab works well with Solr
+* Provide a generic web service for indexing and searching, so BlackLab can easily be used from different languages and building new search applications becomes easier. See [https://github.com/INL/BlackLab-server BlackLab Server (ALPHA)]!
 * Make the content store optional, and make it easier for applications to provide their own way of accessing the original content (for hits highlighting).
 * Make it easier to write bug-free threaded applications (Hits class might have to become immutable)
-* Provide a generic web service for indexing and searching, so BlackLab can easily be used from different languages and building new search applications becomes easier.
 * Experiment with a new type of forward index that combines word+pos+lemma, taking less memory and improving performance.
 * Throw more specific Exceptions, use checked Exceptions where it makes sense.
 * Move classes to different packages so some methods that should not be public can be made package-private instead and the packages feel more logical.
@@ -12,4 +10,4 @@
 * Experiment with distributed searching, to search multiple corpora with one query or speed up searching/sorting for a single corpus.
 * Better SRU CQL support (right now it's experimental and very much incomplete)
 * Random sampling of large resultsets
-* Many little features and improvements.
+* Integrate improvements and suggestions from the community (indexers, parsers, features, …?) (mail me at jan.niestadt@inl.nl)
