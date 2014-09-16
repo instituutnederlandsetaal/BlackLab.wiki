@@ -1,0 +1,16 @@
+BlackLab supports Corpus Query Language, a full-features query language introduced by the Corpus WorkBench (CWB) and also supported by the Lexicom Sketch Engine. It is a standard and powerful way of searching corpora.
+
+The basics of Corpus Query Language is the same in all three projects, but in there are a few minor differences in some of the more advanced features, as well as some features that are exclusive to some projects. For most queries however, this will not be a problem.
+
+This page will introduce the query language and show all features that BlackLab supports. If you want to compare, see [http://cwb.sourceforge.net/files/CQP_Tutorial/ CWB CQL] and [http://www.sketchengine.co.uk/documentation/wiki/SkE/CorpusQuerying Sketch Engine CQL].
+
+= Basics =
+Corpus Query Language is a way to specify a "pattern" you're looking for. A simple pattern is this one:
+
+ [word="man"]
+
+This simply searches for all occurrences of the word "man". If your corpus includes the per-word properties lemma (i.e. headword) and pos (part-of-speech, i.e. noun, verb, etc.), you can query those as well. For example, to find a form of word "search" used as a noun, use this query:
+
+ [lemma="search" & pos="NOU"]
+
+This query would match "search" and "searches" where used as a noun. (Of course, your data may contain slightly different part-of-speech tags.) 
