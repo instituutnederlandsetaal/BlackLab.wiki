@@ -1,6 +1,6 @@
-BlackLab supports Corpus Query Language, a full-features query language introduced by the Corpus WorkBench (CWB) and also supported by the Lexicom Sketch Engine. It is a standard and powerful way of searching corpora.
+BlackLab supports Corpus Query Language, a full-featured query language introduced by the Corpus WorkBench (CWB) and also supported by the Lexicom Sketch Engine. It is a standard and powerful way of searching corpora.
 
-The basics of Corpus Query Language is the same in all three projects, but in there are a few minor differences in some of the more advanced features, as well as some features that are exclusive to some projects. For most queries however, this will not be a problem.
+The basics of Corpus Query Language is the same in all three projects, but in there are a few minor differences in some of the more advanced features, as well as some features that are exclusive to some projects. For most queries however, this will not be an issue.
 
 This page will introduce the query language and show all features that BlackLab supports. If you want to compare, see [http://cwb.sourceforge.net/files/CQP_Tutorial/ CWB CQL] and [http://www.sketchengine.co.uk/documentation/wiki/SkE/CorpusQuerying Sketch Engine CQL].
 
@@ -19,11 +19,11 @@ The first query could be written even simpler without brackets, because "word" i
 
  "man"
 
-To search for all words except nouns:
+You can use the "does not equal" operator (!=) to search for all words except nouns:
 
  [pos != "NOU"]
 
-The strings between quotes don't have to be plain words or codes; they can contain wildcards. To be precise, they are [http://en.wikipedia.org/wiki/Regular_expression regular expressions], which provide a flexible way of matching strings of text. For example, to find "man" or "woman", use:
+The strings between quotes can also contain wildcards, of sorts. To be precise, they are [http://en.wikipedia.org/wiki/Regular_expression regular expressions], which provide a flexible way of matching strings of text. For example, to find "man" or "woman", use:
 
  "(wo)?man"
 
@@ -47,45 +47,46 @@ This would also match "a wise man", "an important man", "the foolish man", etc.
 
 = Token-level regular expression operators =
 
-Corpus Query Language really starts to shine when you start using the regular expression operators on whole tokens as well. If we want to see not just single adjectives applied to "man", but multiple as well:
+Corpus Query Language really starts to shine when you use the regular expression operators on whole tokens as well. If we want to see not just single adjectives applied to "man", but multiple as well:
 
  "an?|the" [pos="ADJ"]+ "man"
 
 This query matches "a little green man", for example. The plus sign after [pos="ADJ"] says that the preceding part should occur one or more times (similarly, * means "zero or more times", and ? means "zero or one time").
 
-If you want only matches with two or three adjectives, you can do that too:
+If you only want matches with two or three adjectives, you can specify that too:
 
  "an?|the" [pos="ADJ"]{2,3} "man"
 
-Or two or more adjectives:
+Or, for two or more adjectives:
 
  "an?|the" [pos="ADJ"]{2,} "man"
 
-You can group sequences of tokens with parentheses and apply operators to the whole group as well. To search for enumerations of any length of nouns preceded by an article:
+You can group sequences of tokens with parentheses and apply operators to the whole group as well. To search for a sequence of nouns, each optionally preceded by an article:
 
- ("a" [pos="NOU"])+ "Panama"
+ ("an?|the"? [pos="NOU"])+
 
-This would match, for example "a man, a plan, a canal: Panama!" (A note about punctuation: in BlackLab, punctuation tends to not be indexed as a separate token, but as a property of a word token - CWB and Sketch Engine on the other hand tend to index punctuation as a separate token instead. You certainly could choose to index punctuation as a separate token in BlackLab, by the way -- it's just not commonly done. Both approaches have their advantages and disadvantages, and the choice affects how you should write your queries.)
+This would, for example, match the well-known palindrome "a man, a plan, a canal: Panama!"
+(A note about punctuation: in BlackLab, punctuation tends to not be indexed as a separate token, but as a property of a word token - CWB and Sketch Engine on the other hand tend to index punctuation as a separate token instead. You certainly could choose to index punctuation as a separate token in BlackLab, by the way -- it's just not commonly done. Both approaches have their advantages and disadvantages, and of course the choice affects how you write your queries.)
 
 = Case- and diacritics sensitivity =
 
-CWB and Sketch Engine both default to (case- and diacritics) sensitive search. BlackLab defaults to *IN*sensitive search (although this default can be changed if you like). To match a pattern sensitively, prefix it with "(?c)":
+CWB and Sketch Engine both default to (case- and diacritics) sensitive search. That is, they exactly match upper- and lowercase letters in your query, plus any accented letters in the query as well. BlackLab, on the contrary, defaults to *IN*sensitive search (although this default can be changed if you like). To match a pattern sensitively, prefix it with "(?c)":
 
  "(?c)Panama"
 
-If you've changed the default to sensitive, but you wish to match a pattern in your query insensitively, prefix it with "(?i)":
+If you've changed the default search to sensitive, but you wish to match a pattern in your query insensitively, prefix it with "(?i)":
 
  [pos="(?i)nou"]
 
-Although BlackLab is capable of choosing case- and diacritics-sensitivity separately, it is not yet possible from Corpus Query Language. We may add this capability if requested.
+Although BlackLab is capable of setting case- and diacritics-sensitivity separately, it is not yet possible from Corpus Query Language. We may add this capability if requested.
 
 = Matching XML elements =
 
-Corpus Query Language allows you to find text in relation to XML elements that occur in it. For example, to find sentences starting with "the", use:
+Corpus Query Language allows you to find text in relation to XML elements that occur in it. For example, if your data contains sentence tags, you could look for sentences starting with "the":
 
  <s> "the"
 
-Similarly, to find sentences ending in "that", use:
+Similarly, to find sentences ending in "that", you would use:
 
  "that" </s>
 
@@ -105,9 +106,9 @@ Or, if you simply want to find all persons, use:
 
 As you can see, the XML element reference is just another query that yields a number of matches. So as you might have guessed, you can use "within" and "containing" with any other query as well. For example:
 
- "an?|the" ([pos="ADJ"]+ containing "tall") "man"
+ ([pos="ADJ"]+ containing "tall") "man"
 
-will find adjectives applied to man, where one of the adjectives is "tall".
+will find adjectives applied to man, where one of those adjectives is "tall".
 
 = Capturing groups =
 (EXPERIMENTAL, see branch capture-groups)
