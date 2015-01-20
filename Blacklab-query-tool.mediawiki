@@ -74,7 +74,7 @@ Find "stad" and "dorp" with 2-10 words in between:
 Find all words:
  []
 
-Zoek all bigrams:
+Find all bigrams:
  [] []
  []{2}
 
