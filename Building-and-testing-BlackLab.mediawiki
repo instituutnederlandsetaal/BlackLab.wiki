@@ -11,13 +11,13 @@ For this document, we assume you’ve used one of these ways to get BlackLab.
 
 == Building the library & docs ==
 
-=== Building using Ant ===
-An Ant buildfile is provided with the source code. If you run "ant" from the project directory, it should build BlackLab.jar and place it in the dist subdirectory.
+=== Building using Maven ===
+BlackLab is built using Maven. Just run "mvn install" from the project directory, and it should download all depencies and build target/blacklab-VERSION.jar.
 
-To generate Javadocs, build the 'javadoc' target (Execute the "ant javadoc" command).
+To generate Javadocs, run "mvn javadoc:javadoc" (or "mvn site" to build the whole project site). The javadoc is generated in target/site/apidocs. (the javadocs are also available online [http://inl.github.io/BlackLab/apidocs/index.html here], as part of the [http://inl.github.io/BlackLab/index.html project site])
 
 === Building from Eclipse ===
-The source code comes in the form of an Eclipse project, so you should be able to import it in Eclipse (for example, using [http://www.eclipse.org/egit/ EGit]) and build it from there.
+You can import Maven projects into Eclipse (using the m2e plugin) and it should configure all the correct settings and be able to be deployed, debugged, etc. from Eclipse.
 
 === Optional: CQL parser generation using JavaCC ===
 The generated parsers are included in the source repository, but if you want to regenerate the parsers, you will need JavaCC. You also need to edit the build.properties file to indicate where your JavaCC is located. Then you should use Ant to build the ‘parsers’ target ("ant parsers").
