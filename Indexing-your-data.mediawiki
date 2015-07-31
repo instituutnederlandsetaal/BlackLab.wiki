@@ -1,6 +1,6 @@
 Indexing your data, if it's in one of the supported input formats, is a matter of running the IndexTool from the command line.
 
-Here's a simple example script that shows how to run the IndexTool (assuming BlackLab.jar is in the current directory and the Lucene, Log4j, etc. libraries are in a subdirectory called lib):
+Here's a simple example script that shows how to run the IndexTool (assuming the BlackLab jar is in the current directory and the Lucene, Log4j, etc. libraries are in a subdirectory called lib; replace VERSION with the version you're using):
 
 <pre>
 # What to index and where to put it
@@ -9,7 +9,7 @@ FORMAT=tei
 INDEXDIR=/data/mycorpus/index
 
 # Run the IndexTool
-java -Xmx2000M -cp BlackLab.jar:lib nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT
+java -Xmx2000M -cp blacklab-VERSION.jar nl.inl.blacklab.tools.IndexTool create $INDEXDIR $INPUTDIR $FORMAT
 </pre>
 
 See also [[Building and testing BlackLab#Indexing_the_Brown_corpus|Indexing the Brown corpus]]
