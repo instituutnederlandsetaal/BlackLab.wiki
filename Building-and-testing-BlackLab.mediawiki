@@ -3,8 +3,6 @@ This page describes the steps necessary to get BlackLab in either binary or sour
 == Getting the source code or binary ==
 If you’d like to test out BlackLab, play around with it, check out the most recent reference documentation  and have a look at its internals, you need to get the source code.
 
-Alternatively, if you just need a binary (JAR file) right now, you can download it directly. Note however that this may not be the most recent version! [https://github.com/INL/BlackLab/wiki/BlackLab-1.0.zip Download BlackLab 1.0 binary]
-
 The source code for BlackLab is hosted here on GitHub. There are several ways to get it, from downloading it in a ZIP file to cloning it using Git, to checking out a working copy using GitHub’s SVN interface.
 
 For this document, we assume you’ve used one of these ways to get BlackLab.
@@ -12,7 +10,7 @@ For this document, we assume you’ve used one of these ways to get BlackLab.
 == Building the library & docs ==
 
 === Building using Maven ===
-BlackLab is built using Maven. Just run "mvn install" from the project directory, and it should download all depencies and build target/blacklab-VERSION.jar.
+BlackLab is built using Maven. Just run "mvn install" from the project directory, and it should download all depencies and build target/blacklab-VERSION.jar (where "VERSION" is replaced with the current BlackLab version, i.e. "1.2-SNAPSHOT").
 
 To generate Javadocs, run "mvn javadoc:javadoc" (or "mvn site" to build the whole project site). The javadoc is generated in target/site/apidocs. (the javadocs are also available online [http://inl.github.io/BlackLab/apidocs/index.html here], as part of the [http://inl.github.io/BlackLab/index.html project site])
 
@@ -27,7 +25,7 @@ The generated parsers are included in the source repository, but if you want to 
 === Indexing the test data ===
 For a quick test, a very small set (a few hundred words at most) of Dutch test data in various of the formats supported by BlackLab (TEI P4/P5, Alto, FoLiA) is provided in the test-data/input directory. (If you want to test with a larger, English test set, see "Indexing the Brown corpus" below)
 
-To index one of the tiny test data files, build BlackLab as described above and change to the ‘target’ directory. Then run the following command:
+To index one of the tiny test data files, build BlackLab as described above and change to the ‘target’ directory. Then run the following command (replace VERSION with your BlackLab version):
 
   java -cp blacklab-VERSION.jar nl.inl.blacklab.tools.IndexTool create test-index "../doc/test-data/TEI P4.xml" tei
 
@@ -56,7 +54,7 @@ To index and query the Brown corpus using BlackLab, create a directory 'brown' i
 
 (NOTE: if you hadn't yet downloaded and built BlackLab, see above and do so now)
 
-Now, from the brown directory, run the IndexTool to index the corpus (replace "/path/to/" with the target directory that the BlackLab JAR was built in):
+Now, from the brown directory, run the IndexTool to index the corpus (replace "/path/to/" with the target directory that the BlackLab JAR was built in; replace VERSION with your BlackLab version):
 
   java -cp /path/to/blacklab-VERSION.jar nl.inl.blacklab.tools.IndexTool create index input tei
 
