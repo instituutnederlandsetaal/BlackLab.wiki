@@ -8,10 +8,8 @@ The BlackLab query tool is a simple command-driven search tool that provides a d
 
 Note that not all features of each query language are supported yet, but the basics are.
 
-== Online and offline ==
-You can use the QueryTool online ('''NOTE: it's temporarily offline, sorry''') to search Corpus Gysseling, a small corpus of historic Dutch (there is also a simpler, more user-friendly interface on this corpus [http://gysseling.corpus.taalbanknederlands.inl.nl/cqlwebapp/search.html here]).
-
-You can also use the QueryTool offline to search your own data set by running it from the commandline. To learn how to quickly index and search the famous Brown corpus, see [[Building and testing BlackLab]].
+== Starting the QueryTool ==
+You can start QueryTool to search your own data set by running it from the commandline. To learn how to quickly index and search a corpus, see [[Building and testing BlackLab]].
 
 == Paging, sorting and grouping ==
 As a first query, type "de" (the) and press Enter. The first twenty hits for this query are shown.
