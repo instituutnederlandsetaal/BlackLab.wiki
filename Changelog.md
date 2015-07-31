@@ -1,13 +1,13 @@
-= Improvements in HEAD =
+# Improvements in HEAD
 
-== Changed ==
+## Changed
 * Switched build from Ant to Maven, and added generating a project site with javadocs, reports, etc.
 * Using less memory by switching some Maps in the forward index to the gs-collections one.
 
-== Fixed ==
+## Fixed
 * When an empty version file is read, don't crash on a NullPointerException.
 
-= Improvements up to v1.1.0 =
+# Improvements up to v1.1.0
 * Upgraded from Lucene 3.6 to Lucene 4.2. This should speed up regular expression searching, among other things. The required Lucene 4 modules are: core, highlighter, queries, queryparser, analyzers-common. Thanks to Marc Kemps-Sneijders from the Meertens Institute for the code submission!
 * The awkwardly-named classes RandomAccessGroup(s) were renamed to HitGroup(s). Also, DocGrouper was renamed to DocGroups to match this naming scheme. The old versions are still around but have been deprecated.
 * HitPropValue classes now need a Hits object to properly serialize/deserialize their values in a way that doesn't break after re-indexing.
@@ -21,9 +21,9 @@
 * Some other methods have been renamed, are no longer needed, etc. and have been deprecated. Deprecated methods state the preferred alternative in the @deprecated Javadoc directive.
 
 
-= Improvements up to v1.0 =
+# Improvements up to v1.0
 
-== Features ==
+## Features
 * Sorting/grouping on multiple properties now works correctly. Use HitPropertyMultiple.
 * You can now sort/group (case-/accent-) sensitively or insensitively.
 * You can now easily get a larger snippet of context around a single hit (say, 100 words before and after the hit). Call Hits.getConcordance(String, Hit, int) for this purpose.
@@ -35,14 +35,14 @@
 * Long-running queries may be interrupted using Thread.interrupt(); this will stop the gathering of hits and return control to the caller.
 * Hacked in (very) experimental SRU CQL (Contextual Query Language) support. Still needs a bit more love though. :-)
 
-== Performance-/memory-related ==
+## Performance-/memory-related
 * Concordances (for KWIC views) are constructed using the forward indices now (including the one for the new ‘punct’ property, containing punctuation and whitespace between words – if you created your own indexer, it pays to update it to include this property). Before they were constructed using the content store, but this method is much faster and more disk cache friendly. 
 * Startup speed has been improved, and there is an option to automatically “warm up” forward indices (i.e. prime the disk cache) in a background thread on startup. Enable this by calling Searcher.setAutoWarmForwardIndices(true); before constructing a Searcher object. This may become the default behaviour in future versions.
 * Applications have more control over the maximum number of hits to retrieve, and the maximum hits to count. “Unlimited” is also an option. By default, no more than 1M hits are retrieved, but all hits are counted.
 * Several types of queries (notably, phrase searches) have been sped up using the ‘guarantee’ methods in BLSpans to determine when certain operations can be skipped.
 * Several other small improvements in performance and memory use.
 
-== Other ==
+## Other
 * Opening the BlackLab index should now be done using Searcher.open() instead of directly through constructor. See the [https://github.com/INL/BlackLab/commit/d1d1b71ca8d5ef2aea25eab5a6e12b7e51cf5f65 commit message] for the rationale.
 * Several superfluous methods were deprecated to simplify the API. The Javadoc will indicate why a method was deprecated and what alternative you should use. Deprecated methods will be removed in the next major version.
 * Many small bugs fixed, comments added and code structure improved.
