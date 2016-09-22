@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/getting-started.html official BlackLab site].
+
+---
+
 Indexing your data, if it's in one of the supported input formats, is a matter of running the IndexTool from the command line.
 
 Here's a simple example script that shows how to run the IndexTool (assuming the BlackLab jar is in the current directory and the Lucene, Log4j, etc. libraries are in a subdirectory called lib; replace VERSION with the version you're using):
