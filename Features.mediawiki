@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/features.html official BlackLab site].
+
+---
+
 BlackLab features include: 
 * '''Index annotated text''', so you can search for specific lemmas or parts of speech. For example, you could search for all verb forms starting with “a”.
 * '''Fast and scalable''': find complex patterns in large corpora (600M words or more) in seconds.
