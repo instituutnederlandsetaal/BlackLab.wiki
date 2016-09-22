@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/roadmap.html official BlackLab site].
+
+---
+
 == Plans for BlackLab 2.0 ==
 * Provide a generic web service for indexing and searching, so BlackLab can easily be used from different languages and building new search applications becomes easier. See [https://github.com/INL/BlackLab-server BlackLab Server (ALPHA)]!
 * Make the content store optional, and make it easier for applications to provide their own way of accessing the original content (for hits highlighting).
