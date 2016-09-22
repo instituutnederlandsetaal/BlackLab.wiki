@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/blog.html official BlackLab site].
+
+---
+
 ''A technical look into the BlackLab corpus retrieval engine. Or: the exciting search for very specific needles in large, annotated haystacks of text.''
 
 == 3 - What BlackLab brings to the Lucene table ==
