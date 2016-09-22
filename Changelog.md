@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/changelog.html official BlackLab site].
+
+---
+
 # Improvements in HEAD
 
 ## Changed
