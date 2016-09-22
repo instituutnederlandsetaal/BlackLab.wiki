@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/ official BlackLab site].
+
+---
+
 A corpus retrieval engine allows you to search for specific patterns in a corpus (a large body of text). Corpora (plural of corpus) often also include linguistic annotation: each word is 'tagged' with its lemma and its part of speech.
 
 So for example, the word 'chickens' would be tagged with the lemma 'chicken' and the part of speech '(plural) noun'. A corpus retrieval engine allows you to query the text based on these annotations, and to construct fairly complex queries combining several different properties.
