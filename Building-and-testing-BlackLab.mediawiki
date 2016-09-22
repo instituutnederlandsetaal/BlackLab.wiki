@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/getting-started.html official BlackLab site].
+
+---
+
 This page describes the steps necessary to get BlackLab in either binary or source form, generate the most recent API documentation (more recent than the [http://inl.github.io/BlackLab/javadoc/index.html online Javadocs]), test it out, and write your own applications  using it.
 
 == Getting the source code or binary ==
