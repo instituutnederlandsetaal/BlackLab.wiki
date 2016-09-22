@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/getting-started.html official BlackLab site].
+
+---
+
 Note: for an even simpler example, see [[Building and testing BlackLab]].
 
 Included in the library is a simple application that demonstrates indexing and searching all in one. Note that you would normally have two separate applications doing these two tasks.
