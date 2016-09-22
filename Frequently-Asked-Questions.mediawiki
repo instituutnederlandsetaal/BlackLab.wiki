@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/faq.html official BlackLab site].
+
+---
+
 == Who is BlackLab for? ==
 BlackLab is a good choice if you want to search a large body of text, possibly annotated with extra information per word (e.g. lemma, part of speech). It adds a number of search features to Lucene.
 
