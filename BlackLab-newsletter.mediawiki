@@ -1,3 +1,7 @@
+'''PLEASE NOTE''': this wiki has been superseded by the [http://inl.github.io/BlackLab/newsletter.html official BlackLab site].
+
+---
+
 '''NOTE:''' if you want to receive an email alert for this newsletter, drop me a line at jan.niestadt@inl.nl.
 
 
